@@ -1,0 +1,66 @@
+# Phonological working memory in adults (Benavides-Varela 2024)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Source
+
+- Repository: unipd (doi:10.25430/researchdata.cab.unipd.it.00001405)
+- Dataset DOI: https://doi.org/10.25430/researchdata.cab.unipd.it.00001405
+- URL: https://researchdata.cab.unipd.it/1405/
+- Creators (repository metadata): Benavides-Varela, Silvia
+- Publication year: 2024
+- Licence stated by the source: CC-BY-4.0
+
+## Contents of this copy
+
+- Recordings converted: 38 of 38 selected (snirf files in the release); subjects: 38; total duration: 36.101 h.
+- fNIRS recording files found by the census, by format: {'snirf': 38}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 40, 'log': 40, 'psydat': 40, '': 1}. They stay available from the source repository.
+- Behavioral CSV, log and psydat files are excluded because they contain participant names and acquisition dates. Source recording 22 is excluded: the original archive member contains 17435 by 156 signal samples but no probe group, wavelengths or optode positions anywhere in its HDF5 hierarchy. Its staged bytes match the CRC-verified archive member (SHA256 6a8c6d99404f87793b5c43b7f10443ef2abd6a4f4a8ba444b23ae589b9bfd305). No geometry is borrowed from another participant. The source archive and prior 38-file output tree are retained.
+- Tasks (BIDS task labels): pWMAd.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 5928}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 38 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 38 of 38 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Wavelengths (nm) | 760, 850 | Source SNIRF nirs/probe/wavelengths; g3c-insp-padova inspection and census g3c-meas-p1405 | wavelengths array([760.,850.]); 38 of 39 headers specify these wavelengths; one header omits them | stated |
+| Sampling frequency (Hz) | 5.2083 | SNIRF time vector census g3c-meas-p1405 | 39 recordings fs=5.2083 Hz | derived-from-data |
+| Channel kinds | raw continuous-wave optical intensity; 156 channels (78 pairs times 2 wavelen... | SNIRF measurementList dataType and census g3c-meas-p1405 | data_types=[1], n_series=156, n_pairs=78 | stated |
+| Channel layout | 24 sources and 29 detectors; coordinates stored in cm | SNIRF probe sourcePos3D/detectorPos3D and metaDataTags; g3c-insp-padova | LengthUnit=cm; census n_sources=24 n_detectors=29 | stated |
+| Device | not stated in inspected source metadata | g3c-insp-padova metadataTags inspection | AppName=snirf-homer3; no ManufacturerName or Model present; rate and wavelengths alone do not identify hardware | stated |
+
+- Flag: Sampling frequency (Hz) not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
+
+## Known issues
+
+- The source contains 39 recordings; only the 38 with recorded probe geometry are included. Recording 22 cannot be read as a complete SNIRF without inventing missing probe information. It also lacks stimulus groups.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
+
+## Events
+
+- 19839 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- 19839 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
+- SNIRF stimulus codes retained verbatim; semantic mapping of numeric codes is unavailable. The repository describes phonological working memory in adults.
+
+## Known gaps
+
+- no associated paper identified.
+

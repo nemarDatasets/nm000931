@@ -1,0 +1,28 @@
+{
+  "Name": "Phonological working memory in adults (Benavides-Varela 2024)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Benavides-Varela, Silvia"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.25430/researchdata.cab.unipd.it.00001405",
+    "https://researchdata.cab.unipd.it/1405/"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "64eccadb13",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.25430/researchdata.cab.unipd.it.00001405",
+      "URL": "https://researchdata.cab.unipd.it/1405/"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}

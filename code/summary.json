@@ -1,0 +1,12 @@
+{
+  "id": "doi_10_25430_researchdata_cab_unipd_it_00001405",
+  "cid": "doi:10.25430/researchdata.cab.unipd.it.00001405",
+  "format": "snirf",
+  "n_selected": 38,
+  "n_ok": 38,
+  "n_fail": 0,
+  "subjects": 38,
+  "hours": 36.101,
+  "rt_all": true,
+  "converter_commit": "64eccadb13"
+}
