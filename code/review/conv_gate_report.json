@@ -1,0 +1,47 @@
+{
+ "id": "doi_10_25430_researchdata_cab_unipd_it_00001405",
+ "cid": "doi:10.25430/researchdata.cab.unipd.it.00001405",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 1142,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 798,
+   "warning:JSON_KEY_RECOMMENDED": 343,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 38,
+  "ok": 38,
+  "data_exact": 38,
+  "n_times_ok": 38,
+  "time_equal": 38,
+  "mne_ok": 38
+ },
+ "events": {
+  "expected": 19839,
+  "tsv": 19839,
+  "src_stim_rows": 39678,
+  "duplicate_rows": 19839,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 235,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 235,
+ "bytes": 929668314,
+ "subjects": 38,
+ "hours": 36.101,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

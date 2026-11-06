@@ -64,3 +64,9 @@ Acquisition facts that the recording files do not state, with where each value c
 
 - no associated paper identified.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.

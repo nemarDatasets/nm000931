@@ -1,0 +1,12 @@
+{
+ "include_regex":"\\.snirf$",
+ "exclude_regex":"_22_task[^/]*\\.snirf$",
+ "subject_regex":"sub-[^_]+_(\\d+)_task",
+ "subjects_expected":38,
+ "subjects_evidence":"Archive inspection g3c-p1405-source-v2: 39 SNIRFs; source number 22 has signals but no probe anywhere in HDF5. Select 38 with source geometry. Source number 02 has behavioral files only.",
+ "task":"phonologicalwm",
+ "events_note":"SNIRF stimulus codes retained verbatim; semantic mapping of numeric codes is unavailable. The repository describes phonological working memory in adults.",
+ "not_converted_note":"Behavioral CSV, log and psydat files are excluded because they contain participant names and acquisition dates. Source recording 22 is excluded: the original archive member contains 17435 by 156 signal samples but no probe group, wavelengths or optode positions anywhere in its HDF5 hierarchy. Its staged bytes match the CRC-verified archive member (SHA256 6a8c6d99404f87793b5c43b7f10443ef2abd6a4f4a8ba444b23ae589b9bfd305). No geometry is borrowed from another participant. The source archive and prior 38-file output tree are retained.",
+ "known_issues":["The source contains 39 recordings; only the 38 with recorded probe geometry are included. Recording 22 cannot be read as a complete SNIRF without inventing missing probe information. It also lacks stimulus groups."],
+ "name":"Phonological working memory in adults (Benavides-Varela 2024)"
+}
