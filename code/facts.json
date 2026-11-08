@@ -32,6 +32,13 @@
       "confidence": "stated",
       "source": "g3c-insp-padova metadataTags inspection",
       "quote": "AppName=snirf-homer3; no ManufacturerName or Model present; rate and wavelengths alone do not identify hardware"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "stated",
+      "source": "repository record doi:10.25430/researchdata.cab.unipd.it.00001405, attached document README.txt > README.txt, paragraph 8 (paper/report match 2026-11-08)",
+      "quote": "in phonological working memory in Italian adults under complex task conditions and varying working memory load",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }
   },
   "confidence_classes": {

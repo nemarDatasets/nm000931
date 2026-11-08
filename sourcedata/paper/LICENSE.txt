@@ -1,0 +1,6 @@
+Repository record: pWM-adults
+DOI: https://doi.org/10.25430/researchdata.cab.unipd.it.00001405
+Journal / year: n/a 2024
+File: 10.25430_researchdata.cab.unipd.it.00001405.txt: plain text of the copy at https://api.datacite.org/dois/10.25430%2Fresearchdata.cab.unipd.it.00001405 (n/a); spans flagged by the privacy screen replaced by "[screened]".
+Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: facts lane text/nm000931.meta.json (licence_of_this_copy), retrieved 2026-11-08T15:40:36Z.
+Please cite the repository record; the licence terms above apply to these files.

@@ -1,0 +1,58 @@
+# Plain text of the repository record: Benavides-Varela, Silvia (first author) (2024). pWM-adults. https://doi.org/10.25430/researchdata.cab.unipd.it.00001405
+# Source of this copy: https://api.datacite.org/dois/10.25430%2Fresearchdata.cab.unipd.it.00001405 (version n/a), retrieved 2026-11-08T15:40:36Z; source sha256 0b24bb463fb955834472edf0935c8a6bf38931e40883d39ed47ae18b1d505fb3.
+# Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+
+## record
+
+Title: pWM-adults
+
+Creators: Benavides-Varela, Silvia
+
+Publisher: Centro di Ateneo per le Biblioteche dell'Università degli Studi di Padova; publication year 2024; DOI 10.25430/researchdata.cab.unipd.it.00001405; version None
+
+## record > rights
+
+Rights: Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/legalcode
+
+Rights:  info:eu-repo/semantics/openAccess
+
+## record > description (Abstract)
+
+This includes behavioral and fNIRS data on a study of phonological working memory in adult participants
+
+## record > subjects
+
+Subject: Learning, memory; cognition in ageing
+
+Subject: Language learning and processing (first and second languages)
+
+## attached document README.txt > README.txt
+
+Experiment exploring the neural mechanisms of order and content processing in phonological working memory in Italian adults under complex task conditions and varying working memory load.
+
+In each trial, participants listened to two nonwords and judged if they were the same or different by button press. Nonwords could be consisting of either five (Low load), seven (Medium load), or nine (High load) CV syllables. Between nonwords, a single-digit multiplication task was inserted to prevent subjects from subvocally rehearsing the first nonword.
+
+The protocol included:
+
+(1) Two control blocks at the beginning of the experiment: pairs of nonwords were always identical and participants had to judge if the voices speaking the first and second nonword were the same or different. Voices were different in 50% of the trials.
+
+(2) Test trials: to practice the experimental procedure. At least 5 trials, or until 80% accuracy was reached in the multiplication task.
+
+(3) Six experimental blocks: the voice speaking both nonwords was always the same. Participants had to judge if the first and second nonword were identical or different. There were three conditions, in which the second nonword could be: 1) identical to the first one (no change condition, 50% of trials), 2) present a change in the order of the two syllables surrounding the middle syllable (order change condition, 25% of trials), 3) present a change in the content of the two syllables surrounding the middle syllable (content change condition, 25% of trials). There were two experimental blocks per working memory load: 5-syllable nonwords (Low load), 7-syllable nonwords (Medium load), and 9-syllable nonwords (High load). Blocks were pseudo-randomized in two loops. The order of the first and second nonword was counterbalanced across participants.
+
+## attached document pWM_adults_description.txt > pWM_adults_description.txt
+
+Title â€œThe neural mechanisms of order and content processing in phonological working memory An fNIRS studyâ€ Description behavioral dataset of the study Theme exploring how the dissociation between order and content processing in phonological working memory is affected by working memory load and complex task conditions, which minimize subvocal rehearsal processes. Modification date October 2023 Details output provided by PsychoPy, most of the columns are related to making the experiment work and are not relevant for data analysis.
+
+Relevant columns for data analysis nw_1 & nw_2 = pair of nonwords used in each trial; first digit indicates the block 34 = control, t = test, 5 = five syllables, 7 = seven syllables, 9 = nine syllables cond = condition; for control blocks 0 = same voice, 1 = different voice; for experimental blocks 0 = no change, 1 = order change, 2 = content change alg = multipication task displayed between nonwords rest_dur = duration of the rest between trials in seconds corr_resp = correct response nonword recognition task corr_alg = correct response multiplication task
+
+Control blocks resp_alg_control.corr = Accuracy multiplication task resp_alg_control.rt = Reaction time multiplication task resp_pair_control.corr = Accuracy nonword recognition task resp_pair_control.rt = Reaction time nonword recognition task
+
+Test trials resp_alg.corr = Accuracy multiplication task resp_alg.rt = Reaction time multiplication task resp_pair_test.corr = Accuracy nonword recognition task resp_pair_test.rt = Reaction time nonword recognition task
+
+Experimental blocks 5 syllables resp_alg_5.corr = Accuracy multiplication task resp_alg_5.rt = Reaction time multiplication task resp_pair_5.corr = Accuracy nonword recognition task resp_pair_5.rt = Reaction time nonword recognition task
+
+7 syllables resp_alg_7.corr = Accuracy multiplication task resp_alg_7.rt = Reaction time multiplication task resp_pair_7.corr = Accuracy nonword recognition task resp_pair_7.rt = Reaction time nonword recognition task
+
+9 syllables resp_alg_9.corr = Accuracy multiplication task resp_alg_9.rt = Reaction time multiplication task resp_pair_9.corr = Accuracy nonword recognition task resp_pair_9.rt = Reaction time nonword recognition task
