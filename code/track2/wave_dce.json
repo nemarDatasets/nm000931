@@ -1,0 +1,627 @@
+{
+ "base": "91dd18cefa25dc15300d6328b844df7642757f43",
+ "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "inputs": {
+  "C": {
+   "base": "91dd18cefa25dc15300d6328b844df7642757f43",
+   "json_sha256": "dcc08a5c2a885ee1b3e6d832ff14de323632944748e14222398638c80ff43ef9",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000931.json",
+   "ready_sha256": "8a6658186a73bd72291c0fe50f312f9c54be9cd65f0179f1efb08c8b65098ee8"
+  },
+  "D": {
+   "base_commit": "91dd18cefa25dc15300d6328b844df7642757f43",
+   "code_manifest_sha256": "0ea1acebeb08380de4b0a42187fceec2746c5332df885b4934eab0c12791babd",
+   "code_version": "geomd0_v4",
+   "files_sha256": {
+    "derivatives/fnirs-montage/README.md": "da86716f35ef6dd09282dcb03bccf89a5a047dbbb95ea6ebbe44c7b02a7a3b10",
+    "derivatives/fnirs-montage/dataset_description.json": "b4d86c068dc283302bf17a306bbb69051a03905160957ed2955bfd3deaa6c980",
+    "derivatives/fnirs-montage/montage_recordings.tsv": "aad868fa2a36fa217b756ef0ac4f4e61fcb3f22d99b2f102fd17a6d36459cef8",
+    "derivatives/fnirs-montage/montages.tsv": "d9e7596f1e1de46a50bccbaa51d3256cc38142b047edd5488e536008ea482008",
+    "derivatives/fnirs-montage/montages/channels.json": "33efcf22dc143beb3e39cd2647eda9b18ed7bd642355bd5804f48c0ef6ce3dbc",
+    "derivatives/fnirs-montage/montages/maf6630a482abefcf_channels.tsv": "8df9d36de30d683d2437ba85441c384818b16c997193296b07fbc332b727f9c3",
+    "derivatives/fnirs-montage/montages/maf6630a482abefcf_optodes.tsv": "eabb7018aff25fb83cdbcc2fb7fd47bf5042296af70abb27fea827dbfa1f91f0",
+    "derivatives/fnirs-montage/sub-01/nirs/sub-01_space-fsaverage_coordsystem.json": "c2d77a65896ea6a07c14d10ab64c835679910a5406dae0c7a46383763ecfa21a",
+    "derivatives/fnirs-montage/sub-01/nirs/sub-01_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-03/nirs/sub-03_space-fsaverage_coordsystem.json": "d8b160be89cbee8c8d8c1dcb1cf3338448d762f53856d16c2d63ee7224fad941",
+    "derivatives/fnirs-montage/sub-03/nirs/sub-03_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-04/nirs/sub-04_space-fsaverage_coordsystem.json": "0b9e2a7a7391dc851b7801f67129fc29cfdd93818d8dd75924d3b8651cd547fc",
+    "derivatives/fnirs-montage/sub-04/nirs/sub-04_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-05/nirs/sub-05_space-fsaverage_coordsystem.json": "5c32ebba0bcde0a621f64bcff4c8d1884801e02c7859aafd65af9e7ca1f39dd4",
+    "derivatives/fnirs-montage/sub-05/nirs/sub-05_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-06/nirs/sub-06_space-fsaverage_coordsystem.json": "681bb283fa35726170ed377ec93be4a26e8898ef399a91eda9ef4e02c58a2909",
+    "derivatives/fnirs-montage/sub-06/nirs/sub-06_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-07/nirs/sub-07_space-fsaverage_coordsystem.json": "8b47ba0e05fc3e45fe52d57752e79a71306ae880da4177f11928f7dbcb54f135",
+    "derivatives/fnirs-montage/sub-07/nirs/sub-07_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-08/nirs/sub-08_space-fsaverage_coordsystem.json": "c1c0172a04543c9ac8159ab7b057793dcee86915f39e8cadbc50e5ac96b9d191",
+    "derivatives/fnirs-montage/sub-08/nirs/sub-08_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-09/nirs/sub-09_space-fsaverage_coordsystem.json": "63b82090e684d3963862e0cc9bf3734419a1b65bcee2a3408a509a3daaf03f73",
+    "derivatives/fnirs-montage/sub-09/nirs/sub-09_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-10/nirs/sub-10_space-fsaverage_coordsystem.json": "1f1ec04ca8f961cb96344d74e9ba0356ae08506415796aa89cfde092b7cbae8c",
+    "derivatives/fnirs-montage/sub-10/nirs/sub-10_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-11/nirs/sub-11_space-fsaverage_coordsystem.json": "11234063ebe5552a161e4f084835bb37a1a73e1fc46d6aea82de1e5b3cf25021",
+    "derivatives/fnirs-montage/sub-11/nirs/sub-11_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-12/nirs/sub-12_space-fsaverage_coordsystem.json": "3fc133059ad7e9b3e4a6dbe036702ff08b0f33036d58d4526697c71f70720ef0",
+    "derivatives/fnirs-montage/sub-12/nirs/sub-12_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-13/nirs/sub-13_space-fsaverage_coordsystem.json": "ee5cf2d9b5941e4ae137af7c6d486e1316a22f872e0a21a63689b17b814f9a3f",
+    "derivatives/fnirs-montage/sub-13/nirs/sub-13_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-14/nirs/sub-14_space-fsaverage_coordsystem.json": "6f9abdb1bc6a694454b1f7db3ebcfa0455836d6693a735d84afda14a57073f52",
+    "derivatives/fnirs-montage/sub-14/nirs/sub-14_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-15/nirs/sub-15_space-fsaverage_coordsystem.json": "32905b352aafb9ce9db575a9698f0db40d44c9cc952eab8a2e1d941a7316139e",
+    "derivatives/fnirs-montage/sub-15/nirs/sub-15_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-16/nirs/sub-16_space-fsaverage_coordsystem.json": "42a70de417d0449057e9660ddc813e3fb99eeefff7a8485ec656c200e61faddb",
+    "derivatives/fnirs-montage/sub-16/nirs/sub-16_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-17/nirs/sub-17_space-fsaverage_coordsystem.json": "388feb81c2b28ba4268efd3b979d1913e51a053d133325ed85df2d4d72e32ed6",
+    "derivatives/fnirs-montage/sub-17/nirs/sub-17_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-18/nirs/sub-18_space-fsaverage_coordsystem.json": "92c90d211652ce0f54f21965b008961e4e2bccbf5a95d85b8503f0505fa69439",
+    "derivatives/fnirs-montage/sub-18/nirs/sub-18_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-19/nirs/sub-19_space-fsaverage_coordsystem.json": "1da3be56ae18d0bf67ad539dc745e11c7bb2c8120fd6907665a32683e54378bb",
+    "derivatives/fnirs-montage/sub-19/nirs/sub-19_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-20/nirs/sub-20_space-fsaverage_coordsystem.json": "69c37846f724167c1c407148c0a100acda7efd07adeaddf85d174d3f1d600f14",
+    "derivatives/fnirs-montage/sub-20/nirs/sub-20_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-21/nirs/sub-21_space-fsaverage_coordsystem.json": "0ba7b833d19059878ea2ce15dfcf3d4ddfeace8518fa78fe01b6c4258eb8f9b0",
+    "derivatives/fnirs-montage/sub-21/nirs/sub-21_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-23/nirs/sub-23_space-fsaverage_coordsystem.json": "087621b0a9c024a4bd64b91cc71f505c07821181146f1841dc47ee2effcbe1bf",
+    "derivatives/fnirs-montage/sub-23/nirs/sub-23_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-24/nirs/sub-24_space-fsaverage_coordsystem.json": "7a159e4cb9d5a4d845b2748c0024eaa7ac71a24082dc5c519ebf0e972a2ecb10",
+    "derivatives/fnirs-montage/sub-24/nirs/sub-24_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-25/nirs/sub-25_space-fsaverage_coordsystem.json": "7b2227afd7d889a2ea66c32051ed295875545092c38ed90c5694c4b4a9ae9900",
+    "derivatives/fnirs-montage/sub-25/nirs/sub-25_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-26/nirs/sub-26_space-fsaverage_coordsystem.json": "2aa067d3e0e213a15412b9da05d3310d6a023591d36f5eabc6273a09b9165ed6",
+    "derivatives/fnirs-montage/sub-26/nirs/sub-26_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-27/nirs/sub-27_space-fsaverage_coordsystem.json": "ec351081c1edc79ce590c7d04e84e844127731410a372f68041466d24ee20a34",
+    "derivatives/fnirs-montage/sub-27/nirs/sub-27_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-28/nirs/sub-28_space-fsaverage_coordsystem.json": "14770901a818d587fa142cdc4216135003b52f18eeaeaf8f2e71d20d8ced2623",
+    "derivatives/fnirs-montage/sub-28/nirs/sub-28_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-29/nirs/sub-29_space-fsaverage_coordsystem.json": "56f051c2108b6a411d26f30e500a9ea3b6e7cbaf031abe49227834aca30a65f7",
+    "derivatives/fnirs-montage/sub-29/nirs/sub-29_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-30/nirs/sub-30_space-fsaverage_coordsystem.json": "7e13765b32aa69187ec4ce5fb233a9afce1ae220ab5bbe88784b2528f34e65f3",
+    "derivatives/fnirs-montage/sub-30/nirs/sub-30_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-31/nirs/sub-31_space-fsaverage_coordsystem.json": "dd2f28f16d39a2d14af9ae6a120ada907e288da9720d0c1e6e191b4ac439829a",
+    "derivatives/fnirs-montage/sub-31/nirs/sub-31_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-32/nirs/sub-32_space-fsaverage_coordsystem.json": "8c2e9a49f2417d8217dfcacbf6078dee235294f23807c6a6ba214056d0acd373",
+    "derivatives/fnirs-montage/sub-32/nirs/sub-32_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-33/nirs/sub-33_space-fsaverage_coordsystem.json": "26578360d0789c126b1a40a7d50b7ee0d0da4ecebdcd217fa1897828f31018eb",
+    "derivatives/fnirs-montage/sub-33/nirs/sub-33_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-34/nirs/sub-34_space-fsaverage_coordsystem.json": "b0269f5271e3e3512bd331884d173261badac6e35567ae825fde350fed2542a1",
+    "derivatives/fnirs-montage/sub-34/nirs/sub-34_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-35/nirs/sub-35_space-fsaverage_coordsystem.json": "719b8298643f985a4ae82c9101e121c76dbd9b395eddcb36795070f8b210168a",
+    "derivatives/fnirs-montage/sub-35/nirs/sub-35_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-36/nirs/sub-36_space-fsaverage_coordsystem.json": "d9787173a9b1beede571d134dd279abcfe254e36132f21d900988ae779534728",
+    "derivatives/fnirs-montage/sub-36/nirs/sub-36_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-37/nirs/sub-37_space-fsaverage_coordsystem.json": "fbe846f0019dfff4baa280f2cb164c9ea8fb2b14c40e15d1bbb2e7ed80974ff0",
+    "derivatives/fnirs-montage/sub-37/nirs/sub-37_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-38/nirs/sub-38_space-fsaverage_coordsystem.json": "422e64782d0c86a0b56096bac157da7fac455ac802cdaa7fb76b70203d2e60df",
+    "derivatives/fnirs-montage/sub-38/nirs/sub-38_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-39/nirs/sub-39_space-fsaverage_coordsystem.json": "8d31fcdcc4c28fb42c2cae36a6f4b683eafd70c0b27ce04fbacc321dbc39a71d",
+    "derivatives/fnirs-montage/sub-39/nirs/sub-39_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240",
+    "derivatives/fnirs-montage/sub-40/nirs/sub-40_space-fsaverage_coordsystem.json": "b0660db1642a34a7d04637603963ea301ca8337b947ebd282b549c5d63ebfd82",
+    "derivatives/fnirs-montage/sub-40/nirs/sub-40_space-fsaverage_optodes.tsv": "354e8299012c918d1a2ad4a72cfaa8da010093df1aa37143046d85fd27b19240"
+   },
+   "manifest_sha256": "584a2155d39dc63839dbe923b904f1cc03a67b60b2632caf8c8f363e18366d94",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000931",
+   "qa": {
+    "detail": "PASS entry tiers ['T4'] (entry code geomd0_v4, utc 2026-11-11T19:02:00Z, status final under the revised rule: every READY tree of this code )",
+    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json_sha256": "dd4acdb1e030bdc5908b09133857b80a8f4ad7d90acb021076fbaa1bf788e77d",
+    "state": "pass"
+   },
+   "ready_sha256": "e44cf44b23ab5c38d9c9f5828ddda17d282e4d65f17fde6ab8229ba2f51b7e4f"
+  }
+ },
+ "payloads_added": [
+  "D",
+  "C"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "C": {
+   "codes_added": 46,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "10",
+     "quote": "trigger_5nw1,trigger_5nw2,trigger_5resp,trigger_5alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "10",
+     "quote": "10,110,210,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "11",
+     "quote": "trigger_5nw1,trigger_5nw2,trigger_5resp,trigger_5alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "11",
+     "quote": "11,111,211,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "12",
+     "quote": "trigger_5nw1,trigger_5nw2,trigger_5resp,trigger_5alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "12",
+     "quote": "12,112,212,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "16",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "16",
+     "quote": "0,6*5=30,right,9,16",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "17",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "17",
+     "quote": "1,6*8=42,left,11,17",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "20",
+     "quote": "trigger_7nw1,trigger_7nw2,trigger_7resp,trigger_7alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "20",
+     "quote": "20,120,220,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "21",
+     "quote": "trigger_7nw1,trigger_7nw2,trigger_7resp,trigger_7alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "21",
+     "quote": "21,121,221,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "22",
+     "quote": "trigger_7nw1,trigger_7nw2,trigger_7resp,trigger_7alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "22",
+     "quote": "22,122,222,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "26",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "26",
+     "quote": "0,8*7=56,right,11,26",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "27",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "27",
+     "quote": "1,2*5=12,left,10,27",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "30",
+     "quote": "trigger_9nw1,trigger_9nw2,trigger_9resp,trigger_9alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "30",
+     "quote": "30,130,230,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "31",
+     "quote": "trigger_9nw1,trigger_9nw2,trigger_9resp,trigger_9alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "31",
+     "quote": "31,131,231,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "32",
+     "quote": "trigger_9nw1,trigger_9nw2,trigger_9resp,trigger_9alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "32",
+     "quote": "32,132,232,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "36",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "36",
+     "quote": "0,8*6=48,right,10,36",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "37",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "37",
+     "quote": "1,4*2=12,left,9,37",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "100",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2,trigger_c_resp,trigger_c_alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "100",
+     "quote": "0,8*6=48,right,10,36,136,236,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "110",
+     "quote": "trigger_5nw1,trigger_5nw2,trigger_5resp,trigger_5alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "110",
+     "quote": "10,110,210,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "111",
+     "quote": "trigger_5nw1,trigger_5nw2,trigger_5resp,trigger_5alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "111",
+     "quote": "11,111,211,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "112",
+     "quote": "trigger_5nw1,trigger_5nw2,trigger_5resp,trigger_5alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "112",
+     "quote": "12,112,212,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "116",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "116",
+     "quote": "0,6*5=30,right,9,16,116",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "117",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "117",
+     "quote": "1,6*8=42,left,11,17,117",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "120",
+     "quote": "trigger_7nw1,trigger_7nw2,trigger_7resp,trigger_7alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "120",
+     "quote": "20,120,220,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "121",
+     "quote": "trigger_7nw1,trigger_7nw2,trigger_7resp,trigger_7alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "121",
+     "quote": "21,121,221,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "122",
+     "quote": "trigger_7nw1,trigger_7nw2,trigger_7resp,trigger_7alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "122",
+     "quote": "22,122,222,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "126",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "126",
+     "quote": "0,8*7=56,right,11,26,126",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "127",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "127",
+     "quote": "1,2*5=12,left,10,27,127",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "130",
+     "quote": "trigger_9nw1,trigger_9nw2,trigger_9resp,trigger_9alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "130",
+     "quote": "30,130,230,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "131",
+     "quote": "trigger_9nw1,trigger_9nw2,trigger_9resp,trigger_9alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "131",
+     "quote": "31,131,231,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "132",
+     "quote": "trigger_9nw1,trigger_9nw2,trigger_9resp,trigger_9alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "132",
+     "quote": "32,132,232,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "136",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "136",
+     "quote": "0,8*6=48,right,10,36,136",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "137",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "137",
+     "quote": "1,4*2=12,left,9,37,137",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "210",
+     "quote": "trigger_5nw1,trigger_5nw2,trigger_5resp,trigger_5alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "210",
+     "quote": "10,110,210,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "211",
+     "quote": "trigger_5nw1,trigger_5nw2,trigger_5resp,trigger_5alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "211",
+     "quote": "11,111,211,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "212",
+     "quote": "trigger_5nw1,trigger_5nw2,trigger_5resp,trigger_5alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "212",
+     "quote": "12,112,212,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "216",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2,trigger_c_resp",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "216",
+     "quote": "0,6*5=30,right,9,16,116,216",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "217",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2,trigger_c_resp",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "217",
+     "quote": "1,6*8=42,left,11,17,117,217",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "220",
+     "quote": "trigger_7nw1,trigger_7nw2,trigger_7resp,trigger_7alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "220",
+     "quote": "20,120,220,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "221",
+     "quote": "trigger_7nw1,trigger_7nw2,trigger_7resp,trigger_7alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "221",
+     "quote": "21,121,221,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "222",
+     "quote": "trigger_7nw1,trigger_7nw2,trigger_7resp,trigger_7alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "222",
+     "quote": "22,122,222,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "226",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2,trigger_c_resp",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "226",
+     "quote": "0,8*7=56,right,11,26,126,226",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "227",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2,trigger_c_resp",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "227",
+     "quote": "1,2*5=12,left,10,27,127,227",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "230",
+     "quote": "trigger_9nw1,trigger_9nw2,trigger_9resp,trigger_9alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "230",
+     "quote": "30,130,230,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "231",
+     "quote": "trigger_9nw1,trigger_9nw2,trigger_9resp,trigger_9alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "231",
+     "quote": "31,131,231,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "232",
+     "quote": "trigger_9nw1,trigger_9nw2,trigger_9resp,trigger_9alg",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "232",
+     "quote": "32,132,232,100",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "236",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2,trigger_c_resp",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "236",
+     "quote": "0,8*6=48,right,10,36,136,236",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "237",
+     "quote": "cond,alg,corr_alg,rest_dur,trigger_c_nw1,trigger_c_nw2,trigger_c_resp",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "237",
+     "quote": "1,4*2=12,left,9,37,137,237",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip!pWM_adults/sub-01/beh/*_Experiment_*.csv (first participant; date in file name omitted)"
+    },
+    {
+     "code": "31",
+     "quote": "cond = condition; for control blocks 0 = same voice, 1 = different voice; for experimental blocks 0 = no change, 1 = order change, 2 = content change",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults_description.txt"
+    },
+    {
+     "code": "31",
+     "quote": "There were two experimental blocks per working memory load: 5-syllable nonwords (Low load), 7-syllable nonwords (Medium load), and 9-syllable nonwords (High load).",
+     "source": "sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/README.txt"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-pWMAd_events.json"
+   ],
+   "n_levels": 46,
+   "payload_base": "91dd18cefa25dc15300d6328b844df7642757f43",
+   "per_file": [
+    {
+     "codes_added": 46,
+     "file": "task-pWMAd_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": []
+  },
+  "D": {
+   "base_commit": "91dd18cefa25dc15300d6328b844df7642757f43",
+   "bytes": 184129,
+   "code_version": "geomd0_v4",
+   "n_files": 83,
+   "qa": {
+    "detail": "PASS entry tiers ['T4'] (entry code geomd0_v4, utc 2026-11-11T19:02:00Z, status final under the revised rule: every READY tree of this code )",
+    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json_sha256": "dd4acdb1e030bdc5908b09133857b80a8f4ad7d90acb021076fbaa1bf788e77d",
+    "state": "pass"
+   },
+   "status": "added",
+   "tiers_written": [
+    "T4"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
