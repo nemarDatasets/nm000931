@@ -16,7 +16,7 @@ fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's t
 ## Provenance tiers (column `provenance_tier`)
 
 - **T1**: positions given in MNI/Talairach (or another template) coordinates by the source; used as reported.
-- **T2**: positions in a head frame defined by anatomical landmarks (declared CapTrak: fsaverage head-MRI transform, as `mne.head_to_mni`; digitised nasion/LPA/RPA in another frame: head frame from the landmarks, then `mne.coreg.Coregistration.fit_fiducials` to fsaverage). No individual scaling.
+- **T2**: positions in a head frame defined by anatomical landmarks (declared CapTrak: fsaverage head-MRI transform, as `mne.head_to_mni`; digitised nasion/LPA/RPA in another frame: head frame from the landmarks, then `mne.coreg.Coregistration.fit_fiducials` to fsaverage). Both T2 methods are rigid (scale 1); the transform of every montage of this dataset, with its scale factor, is listed under "Transform of each montage".
 - **T3** (heuristic): optodes named with standard 10-05 labels, placed at the template position of the name.
 - **T4** (heuristic): 3D positions in an undocumented frame without landmarks; kept as is when they already lie on the template scalp, otherwise centred and isotropically scaled onto standard_1005 (like MtSi1005).
 - **T5** (heuristic): 2D layout only; centred and isotropically scaled onto the azimuthal projection of standard_1005 and projected back onto the template sphere.
@@ -30,3 +30,9 @@ fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's t
 - Recordings: 38; without usable positions: 0.
 
 Short channels: `short_channel` is true when the source-detector distance in the recording's own coordinates is below 15 mm.
+
+## Transform of each montage
+
+(README correction prepared by geomd0_v25 for this tree, code version geomd0_v4, manifest 584a2155d39d; positions and tables unchanged.) Scale factors are uniform; a factor of 1 means the positions keep their physical size.
+
+- `maf6630a482abefcf` (T4, 36.1009 h): centred isotropic fit, uniform scale factor 1.0514 (relative to the declared LengthUnit in mm). Method: heuristic: MtSi1005-like centred isotropic fit to standard_1005 (scale 1.0514, RMS 10.44 mm; native 18.1 mm).

@@ -1,3 +1,6 @@
+1.0.4
+  - derivatives/fnirs-montage/README.md corrected by the geometry lane README check (geomd0_v25): scoped wording and a per-montage transform section; positions and tables unchanged.
+
 1.0.3
   - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
   - derivatives/fnirs-montage/: fNIRS montage derivative added (83 text file(s), checked against its MANIFEST.sha256 and the montage QA).
