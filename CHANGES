@@ -1,3 +1,6 @@
+1.0.5
+  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+
 1.0.4
   - derivatives/fnirs-montage/README.md corrected by the geometry lane README check (geomd0_v25): scoped wording and a per-montage transform section; positions and tables unchanged.
 

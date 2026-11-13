@@ -75,7 +75,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 - Repository record: Benavides-Varela, Silvia (first author) (2024). pWM-adults. https://doi.org/10.25430/researchdata.cab.unipd.it.00001405
 - Association with this dataset: no-paper (data statement: Padova Research Data record 10.25430/researchdata.cab.unipd.it.00001405 'pWM-adults' (the release itself; no paper fetched) / deposit References [...]; task: nonword same/different judgement with multiplication distractor, low/medium/high load / deposit TaskName pWMAd; N: not stated in the record / deposit 38 sub-* folders (39 source recordings, 1 without probe excluded); authors: record creator Benavides-Varela S. / deposit Authors: Benavides-Varela, Silvia; dates: record 2024 / deposit Name '(Benavides-Varela 2024)').
-- Checked against this deposit at commit 1f73e4d2a97b (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit 1f73e4d2a97b (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.25430_researchdata.cab.unipd.it.00001405.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
