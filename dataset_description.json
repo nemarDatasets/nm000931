@@ -1,5 +1,5 @@
 {
-  "Name": "Phonological working memory in adults (Benavides-Varela 2024)",
+  "Name": "fNIRS of phonological working memory during nonword same-different judgements in adults (Benavides-Varela 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -14,7 +14,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "64eccadb13",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000931/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
