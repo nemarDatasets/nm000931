@@ -1,9 +1,34 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of phonological working memory during nonword same-different judgements in adults (Benavides-Varela 2024)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task involving nonword same/different judgements. The task included a multiplication distractor and low, medium and high memory load conditions. Continuous-wave data (760 and 850 nm) are provided in SNIRF format, converted to BIDS-NIRS from the original Padova Research Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 24 sources and 29 detectors (78 source-detector pairs, 156 channels) at about 5.2 Hz. Participants performed a nonword same/different judgement task with a multiplication distractor at low, medium and high load. Stimulus events are stored in the SNIRF files and in events.tsv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Benavides-Varela, Silvia": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "phonological working memory"
+    },
+    {
+      "term": "nonword same-different judgement"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "adults"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.25430/researchdata.cab.unipd.it.00001405",
@@ -21,45 +46,25 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Phonological working memory in adults (Benavides-Varela 2024)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "886 MB (39 files)"
+    "1.61 GB (43 files)"
   ],
   "formats": [
+    ".00001405/DL_DONE",
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adult participants performing a phonological working memory task. The data were converted to BIDS-NIRS (SNIRF) from a public release by the University of Padova research data repository. Recordings were acquired at 760 and 850 nm with 24 sources and 29 detectors, and stimulus events are included.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 156 channels (78 source-detector pairs) at about 5.21 Hz. The task label is pWMAd. SNIRF files were copied unchanged except for anonymised metadata tags, and events were derived from the stimulus groups in the source files.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "phonological working memory"
-    },
-    {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
-    },
-    {
-      "term": "adults"
-    },
-    {
-      "term": "SNIRF"
-    }
-  ],
-  "source_hash": "c399bac65d273172557e16d4ce637a6d0ecbf790c901e4b469e6759a8a8d1065"
+  "source_hash": "56e59548e5aa0345d202e14768161a9bee2187a11625dd7bbb93d445641788e2"
 }
