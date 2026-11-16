@@ -49,6 +49,7 @@ Acquisition facts that the recording files do not state, with where each value c
 ## Known issues
 
 - The source contains 39 recordings; only the 38 with recorded probe geometry are included. Recording 22 cannot be read as a complete SNIRF without inventing missing probe information. It also lacks stimulus groups.
+- Time unit: the SNIRF files of all 38 recordings declare the time unit 'unknown'. Read as seconds, their time axes give a sampling rate of 5.2083 Hz; no evidence supports milliseconds, and the time axes can be read as seconds. Signal data were not changed.
 
 ## Optode positions
 
