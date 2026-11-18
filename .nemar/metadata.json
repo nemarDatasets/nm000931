@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of phonological working memory during nonword same-different judgements in adults (Benavides-Varela 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task. Participants made same/different judgements on nonwords, with a multiplication distractor and low, medium and high memory load. Continuous-wave recordings at 760 and 850 nm were converted to BIDS-NIRS (SNIRF) from the original Padova Research Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of about 5.2 Hz, using 24 sources and 29 detectors (78 source-detector pairs, 156 channels). The task was a nonword same/different judgement with a multiplication distractor at three load levels. SNIRF files were copied unchanged apart from metadata anonymization.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task based on nonword same-different judgements, with a multiplication distractor and low, medium and high memory load conditions. Continuous-wave recordings (760 and 850 nm, 156 channels) are provided in SNIRF format and organized according to BIDS-NIRS. It is a NEMAR copy of the public Padova Research Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 24 sources and 29 detectors (78 source-detector pairs, 156 channels) at about 5.21 Hz. Participants performed a nonword same/different judgement task with a multiplication distractor at three load levels. Files were converted to BIDS-NIRS without filtering or resampling, and one recording lacking probe geometry was excluded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,21 +14,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "working memory"
     },
     {
       "term": "phonological working memory"
     },
     {
-      "term": "nonword judgement"
+      "term": "nonword same-different judgement"
     },
     {
       "term": "adults"
     },
     {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -68,5 +66,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "b81b7c04b92ff2190b4a5193d4cea7a6208c4965c8fefa8c57f84d1389514b97"
+  "source_hash": "0f03fac96cd74a144e47181c6d27caac7c1de570733e228127216721d679037e"
 }
