@@ -24,5 +24,6 @@
       "URL": "https://researchdata.cab.unipd.it/1405/"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "Version": "1.0.10"
 }
