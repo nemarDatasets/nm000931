@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of phonological working memory during nonword same-different judgements in adults (Benavides-Varela 2024)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task involving nonword same/different judgements. The task included a multiplication distractor and low, medium and high memory load conditions. Continuous-wave data (760 and 850 nm) are provided in SNIRF format, converted to BIDS-NIRS from the original Padova Research Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 24 sources and 29 detectors (78 source-detector pairs, 156 channels) at about 5.2 Hz. Participants performed a nonword same/different judgement task with a multiplication distractor at low, medium and high load. Stimulus events are stored in the SNIRF files and in events.tsv.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task. Participants made same/different judgements on nonwords, with a multiplication distractor and low, medium and high memory load. Continuous-wave recordings at 760 and 850 nm were converted to BIDS-NIRS (SNIRF) from the original Padova Research Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of about 5.2 Hz, using 24 sources and 29 detectors (78 source-detector pairs, 156 channels). The task was a nonword same/different judgement with a multiplication distractor at three load levels. SNIRF files were copied unchanged apart from metadata anonymization.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,19 +14,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "working memory"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "phonological working memory"
     },
     {
-      "term": "nonword same-different judgement"
-    },
-    {
-      "term": "near-infrared spectroscopy"
+      "term": "nonword judgement"
     },
     {
       "term": "adults"
+    },
+    {
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     }
   ],
   "related_identifiers": [
@@ -66,5 +68,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "56e59548e5aa0345d202e14768161a9bee2187a11625dd7bbb93d445641788e2"
+  "source_hash": "b81b7c04b92ff2190b4a5193d4cea7a6208c4965c8fefa8c57f84d1389514b97"
 }
