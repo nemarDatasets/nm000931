@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults: Adult pWM dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task involving same/different judgements of nonwords. The task included a multiplication distractor and low, medium and high memory load conditions. Continuous-wave data (760 and 850 nm) are provided in SNIRF format, converted to BIDS-NIRS from the original Padova Research Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 24 sources and 29 detectors (78 source-detector pairs, 156 channels at 760 and 850 nm) at about 5.21 Hz. Participants performed a nonword same/different judgement task with a multiplication distractor at three load levels. Original SNIRF files were copied into BIDS with minimal metadata changes and without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task. Participants made same/different judgements on nonwords, with a multiplication distractor and low, medium and high memory load. The data are continuous-wave recordings at 760 and 850 nm, stored in SNIRF format and organized according to BIDS-NIRS.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 24 sources and 29 detectors (78 source-detector pairs, 156 channels) at about 5.21 Hz. The task was a nonword same/different judgement with a multiplication distractor at three load levels. SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,18 +20,15 @@
       "term": "phonological working memory"
     },
     {
-      "term": "nonword judgement"
-    },
-    {
-      "term": "memory load"
-    },
-    {
-      "term": "adults"
-    },
-    {
       "term": "Memory, Short-Term",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+    },
+    {
+      "term": "nonword judgement"
+    },
+    {
+      "term": "adults"
     }
   ],
   "related_identifiers": [
@@ -72,5 +69,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "a75ce9bd077f07cebbe4cb8bfbccb56a24e5c5fadf6967a1258c5ccc968886c0"
+  "source_hash": "01977975482840baca45863a59290fa2c3c8b6a084fcf1d62b6dfabc71499f8c"
 }
