@@ -25,5 +25,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.11"
+  "Version": "1.0.11",
+  "EthicsApprovals": [
+    "Ethics Committee for research in psychology, University of Padova (protocol #5121)"
+  ]
 }
