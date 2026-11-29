@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults (Benavides-Varela, 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task. Participants made same/different judgements on nonwords with a multiplication distractor, at low, medium and high memory load. The continuous-wave recordings (760 and 850 nm) are provided in SNIRF format and organized according to BIDS-NIRS.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 24 sources and 29 detectors (78 source-detector pairs, 156 channels) at about 5.2 Hz. The task was a nonword same/different judgement with a multiplication distractor under three load levels. Original files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adult participants performing a phonological working memory task. Participants made nonword same/different judgements with a multiplication distractor under low, medium and high memory load. Continuous-wave recordings (760 and 850 nm, 5.2 Hz) are provided in SNIRF format, converted to BIDS-NIRS from the original public release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 24 sources and 29 detectors (78 source-detector pairs, 156 channels, wavelengths 760 and 850 nm) at about 5.2083 Hz. Participants performed a nonword same/different judgement task with a multiplication distractor at three load levels. Files were converted to SNIRF/BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,13 +14,13 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "working memory"
     },
     {
       "term": "phonological working memory"
-    },
-    {
-      "term": "nonword judgement"
     },
     {
       "term": "adults"
@@ -58,7 +58,6 @@
     ".00001405/DL_DONE",
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -67,5 +66,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "f51c5b481aa6b4a540d33bb59796f64fb37d583f49356a3a135ae7f175a3d077"
+  "source_hash": "453042b8b4ce4277e178537083965765cd60fb6601e5680f6d6d0b106b80dc8f"
 }
