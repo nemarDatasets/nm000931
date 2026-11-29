@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults (Benavides-Varela, 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task. Participants made same/different judgements on nonwords with a multiplication distractor at low, medium and high memory load. Continuous-wave recordings at 760 and 850 nm are provided in SNIRF format and organized according to BIDS-NIRS.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 24 sources and 29 detectors (78 source-detector pairs, 156 channels) at about 5.2 Hz. The task was a nonword same/different judgement with a multiplication distractor and low, medium and high load conditions. Original SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task. Participants made same/different judgements on nonwords with a multiplication distractor at low, medium and high memory load. Data are continuous-wave recordings at 760 and 850 nm, converted to BIDS-NIRS in SNIRF format from the original University of Padova release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at wavelengths of 760 and 850 nm with 24 sources and 29 detectors (78 source-detector pairs, 156 channels) at about 5.2 Hz. The task was a nonword same/different judgement with a multiplication distractor at low, medium and high load. Recordings were converted to SNIRF/BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "adults"
     },
     {
-      "term": "SNIRF"
+      "term": "nonword judgement"
     }
   ],
   "related_identifiers": [
@@ -52,7 +52,7 @@
     "nirs"
   ],
   "sizes": [
-    "3.21 GB (82 files)"
+    "3.96 GB (83 files)"
   ],
   "formats": [
     ".00001405/DL_DONE",
