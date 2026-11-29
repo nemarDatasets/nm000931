@@ -1,3 +1,10 @@
+1.0.13 2026-11-29
+  - SNIRF metadata scrubbed in 38 BIDS recording(s): MeasurementDate set to 1 January of the recording year (77 tag(s) over tree and archives). Signal data unchanged.
+  - sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip: rewritten; 39 SNIRF file(s) with MeasurementDate set to 1 January. Other entries unchanged.
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
+  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
+  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+
 1.0.12 2026-11-29
   - 2026-11-21: Name set to "pWM-adults: Adult pWM dataset" (it was "fNIRS of phonological working memory during nonword same-different judgements in adults (Benavides-Varela 2024)").
   - 2026-11-24: dataset_description.json: EthicsApprovals added.
