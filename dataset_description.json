@@ -1,5 +1,5 @@
 {
-  "Name": "pWM-adults: Adult pWM dataset",
+  "Name": "pWM-adults (Benavides-Varela, 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -25,7 +25,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.11",
+  "Version": "1.0.12",
   "EthicsApprovals": [
     "Ethics Committee for research in psychology, University of Padova (protocol #5121)"
   ]
