@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "pWM-adults (Benavides-Varela, 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task. Participants made same/different judgements on nonwords with a multiplication distractor at low, medium and high memory load. Data are continuous-wave recordings at 760 and 850 nm, converted to BIDS-NIRS in SNIRF format from the original University of Padova release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at wavelengths of 760 and 850 nm with 24 sources and 29 detectors (78 source-detector pairs, 156 channels) at about 5.2 Hz. The task was a nonword same/different judgement with a multiplication distractor at low, medium and high load. Recordings were converted to SNIRF/BIDS without filtering or resampling.",
+  "title": "pWM-adults",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adult participants performing a phonological working memory task. Participants made same/different judgements on nonwords, with a multiplication distractor and low, medium and high memory load conditions. The data are a signal-identical BIDS-NIRS (SNIRF) conversion of the original Padova Research Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 24 sources and 29 detectors (78 source-detector pairs, 156 channels) at about 5.2 Hz. The task was a nonword same/different judgement with a multiplication distractor at three load levels (pWMAd). Files were converted to BIDS-NIRS without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,10 +17,10 @@
       "term": "near-infrared spectroscopy"
     },
     {
-      "term": "phonological working memory"
+      "term": "working memory"
     },
     {
-      "term": "working memory"
+      "term": "phonological working memory"
     },
     {
       "term": "adults"
@@ -66,5 +66,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "f1928e16c7ee1e8933c13d2fe0a6157f9070a070c9cad3cc5c85bef9e5e8cb60"
+  "source_hash": "ec1fe85cb8bfc6c13b0d75d6ec11a9894924c024b557613fd64f39079dc79d8b"
 }
