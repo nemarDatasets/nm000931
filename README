@@ -1,6 +1,11 @@
-# pWM-adults (Benavides-Varela, 2024)
+# pWM-adults
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+
+
+## Citation and contact
+
+Benavides-Varela, Silvia. "pWM-adults". https://researchdata.cab.unipd.it/1405/. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -10,6 +15,17 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Creators (repository metadata): Benavides-Varela, Silvia
 - Publication year: 2024
 - Licence stated by the source: CC-BY-4.0
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Ethics Committee for research in psychology, University of Padova (protocol #5121).
+
+
+## At a glance
+
+- 38 participant(s); 38 SNIRF recording(s); task(s): pWMAd; sampling 5.20833 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

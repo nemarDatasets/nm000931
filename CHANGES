@@ -1,3 +1,12 @@
+1.0.15 2026-12-02
+  - Enrichment: Name 'pWM-adults (Benavides-Varela, 2024)' -> author title.
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: HowToAcknowledge citation.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
 1.0.14 2026-11-29
   - sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip: rewritten; the upstream subject label, which held a personal name, replaced by the BIDS subject label (sub-NN) in 278 entry names and in the participant fields of the PsychoPy .csv/.log/.psydat files; absolute Windows paths in those files reduced to paths relative to the experiment folder (home-directory paths to '~'). Recordings and behavioural values unchanged.
   - code/conversion/inputs/census_measure.json, code/track2/wave_dce.json: archive entry paths updated to the new names.
