@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "pWM-adults",
+  "title": "pWM-adults: phonological working memory fNIRS recordings in Italian adults",
   "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adult participants performing a phonological working memory task. Participants made same/different judgements on nonwords, with a multiplication distractor and low, medium and high memory load conditions. The data are a signal-identical BIDS-NIRS (SNIRF) conversion of the original Padova Research Data release.",
   "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 24 sources and 29 detectors (78 source-detector pairs, 156 channels) at about 5.2 Hz. The task was a nonword same/different judgement with a multiplication distractor at three load levels (pWMAd). Files were converted to BIDS-NIRS without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",

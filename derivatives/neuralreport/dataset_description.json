@@ -1,0 +1,12 @@
+{
+  "Name": "NeuralReport QC derivatives for pWM-adults: phonological working memory fNIRS recordings in Italian adults",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "neuralreport",
+      "Version": "0.1.0",
+      "CodeURL": "https://github.com/facebookresearch/neuroai"
+    }
+  ]
+}

@@ -1,27 +1,9 @@
-# sourcedata of this private NEMAR copy
+# Source provenance
 
-## unipd_10.25430_researchdata.cab.unipd.it.00001405/: the original release, exactly as downloaded
+- Source title: pWM-adults
+- Source DOI: https://doi.org/10.25430/researchdata.cab.unipd.it.00001405 (Version `2024-10-23`)
+- Source URL: https://researchdata.cab.unipd.it/1405/
+- Creators (repository metadata): Benavides-Varela, Silvia
+- Licence: CC-BY-4.0
 
-- Source: unipd doi:10.25430/researchdata.cab.unipd.it.00001405, DOI https://doi.org/10.25430/researchdata.cab.unipd.it.00001405, URL https://researchdata.cab.unipd.it/1405/
-- Title (repository metadata): pWM-adults
-- Retrieved: n/a by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC-BY-4.0 (unknown); see LICENCE-source.txt.
-- Files: 5 of 5 original files (797,075,476 of 797,075,476 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: unipd_10.25430_researchdata.cab.unipd.it.00001405/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_none": 5}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 0 files) are not part of the release and are not included.
-
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: unipd_10.25430_researchdata.cab.unipd.it.00001405/EXCLUDED.tsv.
-- Dates and times: 2 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
-
-## Changes in version 1.0.13 (2026-11-29)
-
-Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.13 for the list. The upstream record (SourceDatasets) still holds the original files.
-
-## Changes in version 1.0.14 (2026-11-29)
-
-An archive under sourcedata/ was edited for the identifier screen; see CHANGES 1.0.14. The upstream record (SourceDatasets) still holds the original files.
+Original upstream archives, non-BIDS native files, auxiliary documents, and subject-mapping crosswalks are omitted from `sourcedata/` in this BIDS deposit and remain available from the upstream repository above.

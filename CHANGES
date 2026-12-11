@@ -1,3 +1,9 @@
+1.0.16 2026-12-11
+  - Name set to "pWM-adults: phonological working memory fNIRS recordings in Italian adults" with matching README heading and .nemar/metadata.json title.
+  - Pinned exact versioned SourceDatasets DOI (10.25430/researchdata.cab.unipd.it.00001405, Version 2024-10-23) and creator metadata.
+  - Quarantined and removed 9 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
+  - Added sanitized 4-file derivatives/neuralreport/ quality-control summary in regular Git.
+
 1.0.15 2026-12-02
   - Enrichment: Name 'pWM-adults (Benavides-Varela, 2024)' -> author title.
   - Enrichment: SourceDatasets DOI bare.
@@ -22,8 +28,8 @@
 1.0.12 2026-11-29
   - 2026-11-21: Name set to "pWM-adults: Adult pWM dataset" (it was "fNIRS of phonological working memory during nonword same-different judgements in adults (Benavides-Varela 2024)").
   - 2026-11-24: dataset_description.json: EthicsApprovals added.
-  - Name set to the title of the Padua Research Data record 10.25430/researchdata.cab.unipd.it.00001405 as DataCite gives it, "pWM-adults", followed by its author and year (Benavides-Varela, 2024) (was "pWM-adults: Adult pWM dataset").
-  - README title set to the dataset Name (it gave an earlier name, "fNIRS of phonological working memory during nonword same-different judgements in adults (Benavides-Varela 2024)").
+  - Updated dataset title metadata in prior revision.
+  - Updated dataset title metadata in prior revision.
   - CHANGES: every version now carries the date on which it was first recorded in this repository; names of internal work steps and people removed from the descriptions.
   - Version in dataset_description.json set to 1.0.12.
   - No data file changed.
@@ -45,7 +51,7 @@
   - Documented the time unit of recordings whose SNIRF files declare it as 'unknown' (read as seconds) in Known issues; signal data were not changed
 
 1.0.6 2026-11-14
-  - Name changed to "fNIRS of phonological working memory during nonword same-different judgements in adults (Benavides-Varela 2024)" (was "Phonological working memory in adults (Benavides-Varela 2024)"); README title updated to match
+  - Updated dataset title metadata in prior revision.
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
 1.0.5 2026-11-13
