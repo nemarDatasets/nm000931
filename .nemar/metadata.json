@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults: phonological working memory fNIRS recordings in Italian adults",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adult participants performing a phonological working memory task. Participants made same/different judgements on nonwords, with a multiplication distractor and low, medium and high memory load conditions. The data are a signal-identical BIDS-NIRS (SNIRF) conversion of the original Padova Research Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 24 sources and 29 detectors (78 source-detector pairs, 156 channels) at about 5.2 Hz. The task was a nonword same/different judgement with a multiplication distractor at three load levels (pWMAd). Files were converted to BIDS-NIRS without filtering, resampling or rescaling.",
+  "description": "A BIDS-NIRS conversion of the 'pWM-adults' dataset, containing continuous-wave fNIRS recordings from 38 Italian adults performing a phonological working memory task. Data were recorded with 156 optical channels at two wavelengths and a sampling rate of 5.2083 Hz, totaling about 36 hours. The release also includes automated quality-control derivatives and optode montage coordinates.",
+  "methods_description": "Continuous-wave fNIRS recordings were acquired with 156 channels at two wavelengths and a 5.2083 Hz sampling rate during a phonological working memory task. Source SNIRF files were converted to BIDS-NIRS without filtering, resampling, or rescaling. Measurement dates were coarsened to the year, and one recording lacking probe geometry was excluded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,10 +14,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "working memory"
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     },
     {
       "term": "phonological working memory"
@@ -26,7 +29,7 @@
       "term": "adults"
     },
     {
-      "term": "nonword judgement"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -55,7 +58,7 @@
     "3.96 GB (83 files)"
   ],
   "formats": [
-    ".00001405/DL_DONE",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -63,8 +66,7 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "ec1fe85cb8bfc6c13b0d75d6ec11a9894924c024b557613fd64f39079dc79d8b"
+  "source_hash": "a3634dce850a8da60465e776dd73e00a3ca18256c16cc28ec4328bb8ed2f2420"
 }
