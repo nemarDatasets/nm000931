@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults: phonological working memory fNIRS recordings in Italian adults",
-  "description": "A BIDS-NIRS conversion of the 'pWM-adults' dataset, containing continuous-wave fNIRS recordings from 38 Italian adults performing a phonological working memory task. Data were recorded with 156 optical channels at two wavelengths and a sampling rate of 5.2083 Hz, totaling about 36 hours. The release also includes automated quality-control derivatives and optode montage coordinates.",
-  "methods_description": "Continuous-wave fNIRS recordings were acquired with 156 channels at two wavelengths and a 5.2083 Hz sampling rate during a phonological working memory task. Source SNIRF files were converted to BIDS-NIRS without filtering, resampling, or rescaling. Measurement dates were coarsened to the year, and one recording lacking probe geometry was excluded.",
+  "description": "A BIDS-NIRS release of continuous-wave functional near-infrared spectroscopy (fNIRS) recordings acquired from 38 Italian adults during a phonological working memory task. Recordings were sampled at 5.2083 Hz across 156 channels at two wavelengths and stored in SNIRF format. The release is converted from the public Research Data Unipd dataset 'pWM-adults' and includes quality-control and optode montage derivatives.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 156 optical channels at two wavelengths and a sampling rate of 5.2083 Hz while participants performed a phonological working memory task (task-pWMAd). Recordings were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. One source recording was excluded because its file lacked probe geometry.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,10 +26,10 @@
       "term": "phonological working memory"
     },
     {
-      "term": "adults"
+      "term": "SNIRF"
     },
     {
-      "term": "SNIRF"
+      "term": "adults"
     }
   ],
   "related_identifiers": [
@@ -68,5 +68,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a3634dce850a8da60465e776dd73e00a3ca18256c16cc28ec4328bb8ed2f2420"
+  "source_hash": "0ffdae031cae06ec1ca3bb224a3f1e9c87ad3f2e67e992aadaf8bebcf9d01ed4"
 }
