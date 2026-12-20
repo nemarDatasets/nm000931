@@ -28,7 +28,7 @@ OTHER = {
 TEXT_EXT = ('.json', '.tsv', '.txt', '.md', '.csv', '.bidsignore')
 # exact literals that are ours (workflow directory names, converter version strings); blanked before matching
 DOI_RX = re.compile(r'\b10\.\d{4,9}/[^\s"\'<>]+')
-ALLOW_LITERALS = ('CONVERTER_DIR', 'literature_tools-20261103')
+ALLOW_LITERALS = ('<CONVERTER_DIR>', 'literature_tools-20261103')
 # e-mail domains of public tool authors embedded in files we did not write
 ALLOW_EMAIL = re.compile(r'@(users\.noreply\.github\.com)$', re.I)
 

@@ -1,7 +1,7 @@
 """Shimadzu LABNIRS .OMM binary recordings into the Recording model (no Shimadzu software).
 
 Layout read from the files themselves (5 Nov 2026, lane facts/fr, doi:10.60600/yu/yd0kxw; evidence in
-R6/facts/fr/FORMAT.md). Big-endian throughout.
+<CONVERTER_DIR>/facts/fr/FORMAT.md). Big-endian throughout.
 
 * header: strings with uint32 length prefixes (file name, probe .inf file, C:\\fNIRS\\... folders, start date
   'YYYY/MM/DD hh:mm:ss', subject ID twice); a table ``uint32 3, uint32 n_emitters`` followed by 3 x n_emitters

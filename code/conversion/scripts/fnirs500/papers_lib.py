@@ -11,7 +11,7 @@ import re
 import unicodedata
 from difflib import SequenceMatcher
 
-R5 = os.environ.get('R5', 'PATH_TO_DATA')
+<DATA_ROOT> = os.environ.get('R5', 'PATH_TO_DATA')
 P = os.environ.get('PAPERS_OUT', os.path.join(R5, 'papers'))
 CENSUS = os.path.join(R5, 'census')
 

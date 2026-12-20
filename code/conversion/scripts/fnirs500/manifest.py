@@ -13,7 +13,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import read_jsonl, R5  # noqa: E402
+from common import read_jsonl, <DATA_ROOT>  # noqa: E402
 
 V, OUT = sys.argv[1], sys.argv[2]
 _a = sys.argv[3:]

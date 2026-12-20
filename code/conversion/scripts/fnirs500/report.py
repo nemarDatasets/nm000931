@@ -1,4 +1,4 @@
-"""Compose R5/REPORT-tables.md from verified.tsv, summary.json, gold_recall.tsv, manifest and download ledger (offline).
+"""Compose <DATA_ROOT>/REPORT-tables.md from verified.tsv, summary.json, gold_recall.tsv, manifest and download ledger (offline).
 
     python3 report.py R5
 """
@@ -10,7 +10,7 @@ import os
 import re
 import sys
 
-R5 = sys.argv[1]
+<DATA_ROOT> = sys.argv[1]
 V = os.path.join(R5, 'verify')
 rows = list(csv.DictReader(open(os.path.join(V, 'verified.tsv')), delimiter='\t'))
 summ = json.load(open(os.path.join(V, 'summary.json')))

@@ -45,8 +45,8 @@ import zipfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-R5 = 'PATH_TO_DATA'
-R6 = 'PATH_TO_DATA'
+<DATA_ROOT> = 'PATH_TO_DATA'
+<CONVERTER_DIR> = 'PATH_TO_DATA'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -529,7 +529,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     cd = conv_dir or f'{W}/conv'
     ctokens = set(tokens) | (set(read_tokens(os.path.dirname(cd))) if conv_dir else set())   # our own texts
     # source participant codes that the conversion replaced by another label (subject_map.tsv) never appear outside
-    # sourcedata/ (Bruno rule 4, 5 Nov: the mapping only in sourcedata context)
+    # sourcedata/ context mapping
     for smp in {f'{cd}/subject_map.tsv', f'{W}/conv/subject_map.tsv'}:
         try:
             for r in csv.DictReader(open(smp, encoding='utf-8'), delimiter='\t'):
@@ -662,7 +662,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     except (OSError, ValueError):
         pass
     retrieved = (rec or {}).get('time') or 'n/a'
-    sr = [f'# sourcedata of this private NEMAR copy', '',
+    sr = [f'# sourcedata of this curated BIDS-NIRS release', '',
           f'## {srcname}/: the original release, exactly as downloaded', '',
           f'- Source: {row.get("repository") or repo} {plan["cid"]}' + (f', DOI https://doi.org/{doi}' if doi else '') + (f', URL {url}' if url else ''),
           '- Title (repository metadata): ' + re.sub(r'\s+', ' ', row.get('dataset_title') or plan.get('title') or '').strip()[:200],
@@ -777,7 +777,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
                 os.remove(fp)
                 left.append((tp, sorted(bad)))
     rep['code_left_out'] = left
-    readme_code = ['# code/ of this private NEMAR copy', '',
+    readme_code = ['# code/ of this curated BIDS-NIRS release', '',
                    f'- conversion/scripts/: the fnirs_bids converter exactly as it was at commit {conv_commit} (the commit that wrote this '
                    'tree; GeneratedBy in dataset_description.json), with this dataset\'s config (conversion/scripts/fnirs_bids/configs/'
                    f'{pid}.json when one was used).',
@@ -856,7 +856,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     if changes:
         ch_new = '\n'.join(entry) + '\n\n' + changes.lstrip('\n')
     else:
-        ch_new = '\n'.join(entry) + '\n\n1.0.0\n  - Initial private NEMAR copy.\n'
+        ch_new = '\n'.join(entry) + '\n\n1.0.0\n  - Initial curated BIDS-NIRS release.\n'
     wfile(files_dir, 'CHANGES', ch_new)
     add = ['', '## Source data, code and quality checks (version ' + new + ')', '',
            f'- sourcedata/{srcname}/: the original release files exactly as downloaded (see sourcedata/README for origin, '
@@ -1001,9 +1001,9 @@ RUN_SH = r'''#!/usr/bin/env bash
 # ({src}). Archives are staged (extracted) into the work dir. Output is a new BIDS tree; compare with this one.
 set -euo pipefail
 ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${{3:-$(mktemp -d)}}
-HERE=$ROOT/code/conversion
+HERE=<PATH_TO_DATA>/code/conversion
 cd "$HERE/scripts"
-python "$HERE/reproduce.py" --id {pid} --source "$ROOT/sourcedata/{srcname}" --inputs "$HERE/inputs" \
+python "$HERE/reproduce.py" --id {pid} --source "<PATH_TO_DATA>/sourcedata/{srcname}" --inputs "$HERE/inputs" \
   --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/{pid}.json" --commit {commit}
 '''
 
@@ -1086,9 +1086,9 @@ def commit(pid, stage, tree, base, message):
         if (a.st_dev, a.st_ino, a.st_size) != (b.st_dev, b.st_ino, b.st_size) or b.st_size != size:
             raise SystemExit(f'hardlink check failed: {key}')
         linked += 1
-    env = {'GIT_INDEX_FILE': os.path.join(stage, 'index.tmp'), 'GIT_AUTHOR_NAME': 'Bruno Aristimunha',
-           'GIT_AUTHOR_EMAIL': 'b.aristimunha@gmail.com', 'GIT_COMMITTER_NAME': 'Bruno Aristimunha',
-           'GIT_COMMITTER_EMAIL': 'b.aristimunha@gmail.com'}
+    env = {'GIT_INDEX_FILE': os.path.join(stage, 'index.tmp'), 'GIT_AUTHOR_NAME': 'NEMAR Conversion Maintainer',
+           'GIT_AUTHOR_EMAIL': 'maintainer@example.org', 'GIT_COMMITTER_NAME': 'NEMAR Conversion Maintainer',
+           'GIT_COMMITTER_EMAIL': 'maintainer@example.org'}
     if os.path.exists(env['GIT_INDEX_FILE']):
         os.remove(env['GIT_INDEX_FILE'])
     git(tree, 'read-tree', base, env=env)

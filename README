@@ -20,7 +20,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **Subjects**: 38 (`sub-01`, `sub-03`–`sub-21`, and `sub-23`–`sub-40`; `participants.tsv` has one row for each)
 - **Sessions**: 0 session labels; each subject has one recording directly under `sub-*/nirs/`.
 - **SNIRF recordings**: 38 files (`36.10` hours total), one for each subject listed above.
-- **BIDS task labels**: `n/a`
+- **BIDS task labels**: `pWMAd` (see `task-pWMAd_events.json`)
 - **Channels per recording**: every one of the 38 recordings has exactly 156 optical channels (2 wavelengths): `sub-01`, `sub-03`–`sub-21`, and `sub-23`–`sub-40` each have 156.
 - **Sampling frequency**: every one of the 38 recordings has exactly `5.20833` Hz: `sub-01`, `sub-03`–`sub-21`, and `sub-23`–`sub-40` each declare `5.20833` in its `*_nirs.json`.
 - **Per-recording facts**: `sub-01=156/5.20833`, `sub-03=156/5.20833`, `sub-04=156/5.20833`, `sub-05=156/5.20833`, `sub-06=156/5.20833`, `sub-07=156/5.20833`, `sub-08=156/5.20833`, `sub-09=156/5.20833`, `sub-10=156/5.20833`, `sub-11=156/5.20833`, `sub-12=156/5.20833`, `sub-13=156/5.20833`, `sub-14=156/5.20833`, `sub-15=156/5.20833`, `sub-16=156/5.20833`, `sub-17=156/5.20833`, `sub-18=156/5.20833`, `sub-19=156/5.20833`, `sub-20=156/5.20833`, `sub-21=156/5.20833`, `sub-23=156/5.20833`, `sub-24=156/5.20833`, `sub-25=156/5.20833`, `sub-26=156/5.20833`, `sub-27=156/5.20833`, `sub-28=156/5.20833`, `sub-29=156/5.20833`, `sub-30=156/5.20833`, `sub-31=156/5.20833`, `sub-32=156/5.20833`, `sub-33=156/5.20833`, `sub-34=156/5.20833`, `sub-35=156/5.20833`, `sub-36=156/5.20833`, `sub-37=156/5.20833`, `sub-38=156/5.20833`, `sub-39=156/5.20833`, `sub-40=156/5.20833` (each pair is `channel_count/sampling_rate_hz`).
@@ -43,7 +43,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Directory layout
 
 - `LICENSE`, `README`, `CHANGES`, `.bidsignore`, and `dataset_description.json` — deposit metadata and documentation.
-- `participants.tsv` and `participants.json` — participant table and column metadata.
+- `participants.tsv`, `participants.json`, and `task-pWMAd_events.json` — participant table, column metadata, and root event definitions.
 - `sub-*/nirs/` — 38 subject directories, each with one SNIRF recording and its NIRS JSON, channels, events, optodes, and coordinate-system sidecars.
 - `code/` — conversion, processing, and quality-control source files and summaries; `code/README` lists the tracked files.
 - `sourcedata/` — source provenance documentation only.

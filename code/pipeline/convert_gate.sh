@@ -6,20 +6,20 @@ set -uo pipefail
 R6=${CONVERTER_ROOT:-.}
 ROOT=${DATA_ROOT:-.}
 ID=$1; SNAP=$2; LIM=${3:-0}
-W=$R6/converter-work/$ID; T=$W/bids; C=$W/conv
+W=$<CONVERTER_DIR>/converter-work/$ID; T=$W/bids; C=$W/conv
 mkdir -p $W
 say(){ echo "$(date -u +%FT%TZ) ${JOB_NAME:-?} $*" | tee -a $W/STATE; }
 mkdir $W/LOCK 2>/dev/null || { say "SKIP locked by $(cat $W/LOCK/owner 2>/dev/null)"; exit 5; }
 echo "${JOB_NAME:-?} ${RUNNER_SLOT:-} $(date -u +%FT%TZ)" > $W/LOCK/owner
 trap 'mv $W/LOCK $W/LOCK.released-$(date -u +%m%d%H%M%S)-$$ 2>/dev/null' EXIT
 COMMIT=$(cat $SNAP/COMMIT)
-if [ -e $R6/ALLOWED_SNAPS ] && ! grep -qx "$(basename $SNAP)" $R6/ALLOWED_SNAPS; then say "SKIP stale snapshot $(basename $SNAP)"; exit 6; fi
+if [ -e $<CONVERTER_DIR>/ALLOWED_SNAPS ] && ! grep -qx "$(basename $SNAP)" $<CONVERTER_DIR>/ALLOWED_SNAPS; then say "SKIP stale snapshot $(basename $SNAP)"; exit 6; fi
 [ -e $W/NEMAR_ID ] && { say "HOLD: NEMAR_ID exists, not reconverting"; exit 4; }
 TS=$(date -u +%m%d%H%M%S)
 [ -d $T ] && { mv $T $W/bids.prev-$TS; say "moved previous tree to bids.prev-$TS"; }
 [ -d $C ] && mv $C $W/conv.prev-$TS
 mkdir -p $C
-PY=$ROOT/env/bin/python
+PY=<PATH_TO_DATA>/env/bin/python
 cd $SNAP/scripts
 CFG=fnirs_bids/configs/$ID.json
 say "CONVERT start commit=$COMMIT cfg=$([ -e $CFG ] && echo $CFG || echo none)"
