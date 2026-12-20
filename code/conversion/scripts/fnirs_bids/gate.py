@@ -1,5 +1,5 @@
 """Gates for one converted dataset: BIDS validator, round trip (from the conversion report), events count, privacy,
-size and file count. Writes <work>/gate_report.json and prints GATE_OK or GATE_FAIL <reasons>.
+size and file count. Writes <work>/gate_report.json and prints PASS or GATE_FAIL <reasons>.
 
 Usage: python -m fnirs_bids.gate --bids <tree> --work <work> [--validator <bids-validator-deno>]
 """
@@ -14,7 +14,7 @@ from collections import Counter
 
 from .privacy import scan_tree
 
-VALIDATOR = '/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/env/bin/bids-validator-deno'
+VALIDATOR = 'PATH_TO_DATA'
 
 
 def validator_cmd(exe, tree):
@@ -148,7 +148,7 @@ def main(argv=None):
         reasons.append('subject count differs from the census/config (set subjects_expected in the dataset config with evidence)')
     if pv['n_findings']:
         reasons.append(f"privacy findings={pv['n_findings']}")
-    g['verdict'] = 'GATE_OK' if not reasons else 'GATE_FAIL'
+    g['verdict'] = 'PASS' if not reasons else 'GATE_FAIL'
     g['reasons'] = reasons
     with open(os.path.join(a.work, 'gate_report.json'), 'w') as f:
         json.dump(g, f, indent=1)

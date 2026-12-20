@@ -1,7 +1,7 @@
-"""Review packet for one converted dataset (input to the per-dataset code review) + lane status snapshot.
+"""Review packet for one converted dataset (input to the per-dataset conversion verification) + lane status snapshot.
 
 Usage: python -m fnirs_bids.packet <R6> [--loop SECONDS --until EPOCH]
-For every R6/work/<id> whose STATE ends with 'gated_ok' or 'gate_failed' and whose packet is missing or older than the
+For every R6CONVERTER_DIR/<id> whose STATE ends with 'passed' or 'failed' and whose packet is missing or older than the
 gate report, writes R6/reviews/packets/<id>.md. Always rewrites R6/status_snapshot.tsv (id, state, subjects, hours,
 files, bytes, validator errors, privacy findings, roundtrip ok/n, review verdict, nemar id).
 """
@@ -145,7 +145,7 @@ def once(r6):
             cur = json.load(open(os.path.join(w, 'bids', 'code', 'summary.json'))).get('converter_commit', '')
         except Exception:  # noqa: BLE001
             cur = ''
-        if g and st == 'gated_ok' and cur in allowed and (not os.path.exists(pk) or os.path.getmtime(pk) < os.path.getmtime(gp)):
+        if g and st == 'passed' and cur in allowed and (not os.path.exists(pk) or os.path.getmtime(pk) < os.path.getmtime(gp)):
             try:
                 packet(r6, pid, plan[pid])
             except Exception as ex:  # noqa: BLE001

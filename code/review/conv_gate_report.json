@@ -42,6 +42,6 @@
  "bytes": 929668314,
  "subjects": 38,
  "hours": 36.101,
- "verdict": "GATE_OK",
+ "verdict": "PASS",
  "reasons": []
 }

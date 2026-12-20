@@ -1,7 +1,7 @@
 {
  "id": "doi_10_25430_researchdata_cab_unipd_it_00001405",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/doi_10_25430_researchdata_cab_unipd_it_00001405/bids",
+ "tree": "PATH_TO_DATA",
  "n_recordings": 38,
  "n_read": 38,
  "read_errors": [],

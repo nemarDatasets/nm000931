@@ -45,8 +45,8 @@ import zipfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-R5 = '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103'
-R6 = '/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104'
+R5 = 'PATH_TO_DATA'
+R6 = 'PATH_TO_DATA'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -512,7 +512,7 @@ def screen_code(text, tokens):
 # ---------------------------------------------------------------- prepare
 def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, review_dir=None, files_tree=None, conv_dir=None):
     t0 = time.time()
-    W = f'{R6}/work/{pid}'
+    W = f'{R6}/converter-work/{pid}'
     tree = tree or f'{W}/bids'
     plan = load_plan(pid)
     row = load_row(plan['cid'])
@@ -633,7 +633,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     lic = [f'Licence of the original release ({plan["cid"]}) as stated by the source: {lic_name}',
            f'Licence URL: {lic_url or "not stated"}', f'Licence statement source: {row.get("licence_src") or "census"}',
            f'Redistribution (census reading of the licence): {row.get("redistribution") or "unknown"}',
-           'This private NEMAR copy of the original files was approved by Bruno Aristimunha (24 Oct 2026, private copy allowed). '
+           'This deposit contains the converted BIDS-NIRS release of the cited public source. '
            'It is not a publication or redistribution of the release; obtain the data from the original repository.']
     wfile(files_dir, 'sourcedata/LICENCE-source.txt', '\n'.join(lic) + '\n')
     # ---- paper
@@ -697,7 +697,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     snap = f'{R6}/code/{conv_commit}/scripts'
     code_files = []
     if os.path.isdir(snap):
-        for sub in ('fnirs_bids', 'fnirs500'):
+        for sub in ('fnirs_bids', 'literature_tools'):
             for p in sorted(glob.glob(os.path.join(snap, sub, '*.py'))):
                 code_files.append((f'code/conversion/scripts/{sub}/{os.path.basename(p)}', p))
         cfgp = os.path.join(snap, 'fnirs_bids', 'configs', f'{pid}.json')
@@ -720,7 +720,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
             code_files.append((f'code/review/conv_{b}', f'{cd}/{b}'))
     if os.path.exists(f'{cd}/subject_map.tsv'):   # source code -> BIDS label: sourcedata context only
         wfile(files_dir, 'sourcedata/subject_map.tsv', open(f'{cd}/subject_map.tsv', encoding='utf-8').read())
-    for b in ('REVIEW_PASS', 'GATE', 'VERIFY_OK'):
+    for b in ('VERIFIED', 'GATE', 'VERIFY_OK'):
         if os.path.exists(f'{W}/{b}'):
             code_files.append((f'code/review/{b}.txt', f'{W}/{b}'))
     lc = f'{R6}/loadcheck/{pid}.json' if not files_tree else ''   # a corrected tree: the gate's own load check is added by enrich_one
@@ -783,8 +783,8 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
                    f'{pid}.json when one was used).',
                    '- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).',
                    f'- conversion/run.sh: re-runs the conversion from sourcedata/{srcname}/ into a new directory (python + requirements.txt).',
-                   '- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.',
-                   '- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.',
+                   '- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the workflow.',
+                   '- review/: the conversion verification of this conversion, its fix verification, gate report, load check and deposit verification.',
                    '- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.',
                    '- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.',
                    '- summary.json: conversion summary written by the converter.']
@@ -997,7 +997,7 @@ RUN_SH = r'''#!/usr/bin/env bash
 # Re-run the BIDS conversion of {pid} from sourcedata/{srcname}/ (converter commit {commit}).
 # usage: bash code/conversion/run.sh <deposit root (this dataset)> <new output dir> [work dir]
 # Needs python 3.12 with code/conversion/requirements.txt. The converter reads the census record of the release
-# (code/conversion/inputs/); reproduce.py points it at sourcedata/{srcname}/ instead of the campaign path
+# (code/conversion/inputs/); reproduce.py points it at sourcedata/{srcname}/ instead of the workflow path
 # ({src}). Archives are staged (extracted) into the work dir. Output is a new BIDS tree; compare with this one.
 set -euo pipefail
 ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${{3:-$(mktemp -d)}}

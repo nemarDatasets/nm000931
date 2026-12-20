@@ -1,7 +1,7 @@
 {
  "cid": "doi:10.25430/researchdata.cab.unipd.it.00001405",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/doi_10_25430_researchdata_cab_unipd_it_00001405",
+ "target_dir": "PATH_TO_DATA",
  "time": "2026-11-05T23:36:17Z",
  "recordings": [
   {

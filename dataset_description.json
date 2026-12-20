@@ -12,7 +12,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS conversion scripts (code/conversion/scripts/fnirs_bids)",
       "Version": "64eccadb13",
       "CodeURL": "https://github.com/nemarDatasets/nm000931/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -26,7 +26,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite Benavides-Varela, Silvia (2024). \"pWM-adults\" (Research Data Unipd, Version 2024-10-23, https://doi.org/10.25430/researchdata.cab.unipd.it.00001405).",
-  "Version": "1.0.17",
+  "Version": "1.0.18",
   "EthicsApprovals": [
     "The study was approved by the Ethics Committee for research in psychology at our University"
   ]

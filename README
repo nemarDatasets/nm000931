@@ -2,7 +2,7 @@
 
 ## Overview and scope of this NEMAR deposit
 
-This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "pWM-adults" (`10.25430/researchdata.cab.unipd.it.00001405`, Version `2024-10-23`, https://researchdata.cab.unipd.it/1405/). This BIDS-NIRS conversion includes 38 continuous-wave fNIRS SNIRF recordings (`task-pWMAd`, 156 channels across two wavelengths at 5.2083 Hz; `MeasurementDate` coarsened to `YYYY-01-01`). The original `pWM_adults.zip` archive, PsychoPy behavioural `.csv`/`.log`/`.psydat` files, `sourcedata/subject_map.tsv`, and source recording 22 (missing probe/optode geometry in the upstream HDF5 file) are omitted from this repository and remain documented via the upstream Research Data Unipd DOI.
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "pWM-adults" (`10.25430/researchdata.cab.unipd.it.00001405`, Version `2024-10-23`, https://researchdata.cab.unipd.it/1405/). This BIDS-NIRS conversion includes 38 continuous-wave fNIRS SNIRF recordings (`task-pWMAd`, 156 channels across two wavelengths at 5.20833 Hz; `MeasurementDate` coarsened to `YYYY-01-01`). The original upstream archive and auxiliary non-BIDS files are not included in this repository and remain documented via the upstream Research Data Unipd DOI.
 
 ## Source and citation
 
@@ -17,18 +17,19 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Dataset summary (measured at HEAD)
 
 - **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
-- **Participants**: 38 (`participants.tsv` columns: `participant_id`)
-- **Participant count reconciliation**: The upstream Research Data Unipd archive contains 39 SNIRF recordings plus PsychoPy behavioural CSV/log/psydat files; behavioural files are omitted because they contain participant names and acquisition dates, and source recording 22 is omitted because its HDF5 file contains no probe, wavelength, or optode geometry, leaving 38 valid BIDS participants.
-- **SNIRF recordings**: 38 files (`36.10` hours total)
+- **Subjects**: 38 (`sub-01`, `sub-03`–`sub-21`, and `sub-23`–`sub-40`; `participants.tsv` has one row for each)
+- **Sessions**: 0 session labels; each subject has one recording directly under `sub-*/nirs/`.
+- **SNIRF recordings**: 38 files (`36.10` hours total), one for each subject listed above.
 - **BIDS task labels**: `n/a`
-- **Channels per recording**: 156 optical channels (2 wavelengths)
-- **Sampling frequency**: 5.2083 Hz
+- **Channels per recording**: every one of the 38 recordings has exactly 156 optical channels (2 wavelengths): `sub-01`, `sub-03`–`sub-21`, and `sub-23`–`sub-40` each have 156.
+- **Sampling frequency**: every one of the 38 recordings has exactly `5.20833` Hz: `sub-01`, `sub-03`–`sub-21`, and `sub-23`–`sub-40` each declare `5.20833` in its `*_nirs.json`.
+- **Per-recording facts**: `sub-01=156/5.20833`, `sub-03=156/5.20833`, `sub-04=156/5.20833`, `sub-05=156/5.20833`, `sub-06=156/5.20833`, `sub-07=156/5.20833`, `sub-08=156/5.20833`, `sub-09=156/5.20833`, `sub-10=156/5.20833`, `sub-11=156/5.20833`, `sub-12=156/5.20833`, `sub-13=156/5.20833`, `sub-14=156/5.20833`, `sub-15=156/5.20833`, `sub-16=156/5.20833`, `sub-17=156/5.20833`, `sub-18=156/5.20833`, `sub-19=156/5.20833`, `sub-20=156/5.20833`, `sub-21=156/5.20833`, `sub-23=156/5.20833`, `sub-24=156/5.20833`, `sub-25=156/5.20833`, `sub-26=156/5.20833`, `sub-27=156/5.20833`, `sub-28=156/5.20833`, `sub-29=156/5.20833`, `sub-30=156/5.20833`, `sub-31=156/5.20833`, `sub-32=156/5.20833`, `sub-33=156/5.20833`, `sub-34=156/5.20833`, `sub-35=156/5.20833`, `sub-36=156/5.20833`, `sub-37=156/5.20833`, `sub-38=156/5.20833`, `sub-39=156/5.20833`, `sub-40=156/5.20833` (each pair is `channel_count/sampling_rate_hz`).
 - **Header acquisition dates (`MeasurementDate`)**: `2023-01-01`, `2024-01-01` (coarsened so no day-level acquisition dates are retained)
 
 ## Licence and ethics
 
 - **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream release.
-- **Ethics**: Approved by the Ethics Committee for Research in Psychology at the University of Padova (protocol 5121; verbatim statement confirmed by Dr. Silvia Benavides-Varela).
+- **Ethics**: `dataset_description.json` records: “The study was approved by the Ethics Committee for research in psychology at our University”. No protocol number is asserted here because protocol 5121 is not verified by the repository’s source materials.
 
 ## Quality-control derivatives
 
@@ -37,4 +38,13 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Conversion and provenance notes
 
 - Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
-- All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and subject crosswalk tables are omitted from `sourcedata/` and remain available at the cited upstream DOI.
+- The upstream archive and native non-BIDS data are not included in `sourcedata/`; that directory contains only the source-provenance README and licence statement. The upstream release remains available at the cited DOI.
+
+## Directory layout
+
+- `LICENSE`, `README`, `CHANGES`, `.bidsignore`, and `dataset_description.json` — deposit metadata and documentation.
+- `participants.tsv` and `participants.json` — participant table and column metadata.
+- `sub-*/nirs/` — 38 subject directories, each with one SNIRF recording and its NIRS JSON, channels, events, optodes, and coordinate-system sidecars.
+- `code/` — conversion, processing, and quality-control source files and summaries; `code/README` lists the tracked files.
+- `sourcedata/` — source provenance documentation only.
+- `derivatives/fnirs-montage/` — optode montage derivative; `derivatives/neuralreport/` — four-file quality-control derivative.

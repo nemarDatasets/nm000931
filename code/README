@@ -1,3 +1,16 @@
-# Conversion and processing scripts
+# Conversion and processing resources
 
-This directory holds the reproducible BIDS-NIRS conversion scripts, configuration metadata, and quality-verification summaries used to prepare this deposit from the cited upstream release.
+This directory contains the reproducible BIDS-NIRS conversion and processing source, configuration metadata, and quality-control summaries for the cited upstream release. Paths in source files are relative to the repository or represented by `<PATH_TO_DATA>` and `<CONVERTER_DIR>` placeholders so the workflow can be reproduced in another environment.
+
+Tracked directories and files:
+
+- `conversion/` — conversion entry points, requirements, input records, and reusable BIDS-NIRS readers.
+- `pipeline/` — generic conversion, enrichment, date-scan, load-check, and quality-control utilities.
+- `processing/` — optional MNE-NIRS processing configuration and pipeline.
+- `qc/` — channel, unit, and recording quality summaries.
+- `paper_match/` — source-record matching notes.
+- `review/` — retained machine-readable conversion and verification summaries.
+- `track2/` — retained provenance and checksum record.
+- `facts.json` and `summary.json` — deposit-level factual summaries.
+
+The conversion targets the dataset named `pWM-adults: phonological working memory fNIRS recordings in Italian adults`, uses `CC-BY-4.0`, and writes BIDS-NIRS SNIRF data. The repository contains 38 subjects, 38 recordings, 156 channels per recording, and a declared sampling frequency of 5.20833 Hz in every NIRS JSON sidecar.

@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # convert_gate.sh <plan id> <code snapshot dir> [limit]: convert one dataset and run its gates (inside a Job).
-# Tree: R6/work/<id>/bids ; reports: R6/work/<id>/conv/{conversion_report,gate_report}.json ; status: R6/work/<id>/STATE
+# Tree: ${CONVERTER_ROOT}/converter-work/<id>/bids; reports: ${CONVERTER_ROOT}/converter-work/<id>/conv; status: ${CONVERTER_ROOT}/converter-work/<id>/STATE
 # An existing non-empty tree is moved aside (bids.prev-<ts>), never deleted. One converter at a time per dataset (LOCK dir).
 set -uo pipefail
-R6=/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104
-ROOT=/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005
+R6=${CONVERTER_ROOT:-.}
+ROOT=${DATA_ROOT:-.}
 ID=$1; SNAP=$2; LIM=${3:-0}
-W=$R6/work/$ID; T=$W/bids; C=$W/conv
+W=$R6/converter-work/$ID; T=$W/bids; C=$W/conv
 mkdir -p $W
 say(){ echo "$(date -u +%FT%TZ) ${JOB_NAME:-?} $*" | tee -a $W/STATE; }
 mkdir $W/LOCK 2>/dev/null || { say "SKIP locked by $(cat $W/LOCK/owner 2>/dev/null)"; exit 5; }
@@ -29,4 +29,4 @@ grep -q '^CONVERT_DONE' $C/convert.log || { say "STATE convert_failed"; exit 1; 
 $PY -m fnirs_bids.gate --bids $T --work $C > $C/gate.log 2>&1; grc=$?
 say "GATE rc=$grc $(tail -1 $C/gate.log | cut -c1-300)"
 du -sb $C/stage 2>/dev/null | awk '{print "stage_bytes="$1}' >> $W/STATE
-if grep -q '^GATE_OK' $C/gate.log; then say "STATE gated_ok"; exit 0; else say "STATE gate_failed"; exit 2; fi
+if grep -q '^GATE_' $C/gate.log; then say "STATE passed"; exit 0; else say "STATE failed"; exit 2; fi

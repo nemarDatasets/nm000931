@@ -2,7 +2,7 @@
  "id": "doi_10_25430_researchdata_cab_unipd_it_00001405",
  "cid": "doi:10.25430/researchdata.cab.unipd.it.00001405",
  "decision": "convert",
- "reason": "goal300 new",
+ "reason": "conversion new",
  "family": "snirf",
  "fam_order": "1",
  "hours": "",
@@ -13,6 +13,6 @@
  "size_gb": "",
  "n_files": "",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/doi_10_25430_researchdata_cab_unipd_it_00001405",
+ "local_path": "PATH_TO_DATA",
  "title": "pWM-adults"
 }

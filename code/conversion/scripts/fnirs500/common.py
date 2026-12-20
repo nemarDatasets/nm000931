@@ -1,8 +1,8 @@
-"""Shared helpers for the fnirs500 lane (Voyager Jobs only; stdlib only).
+"""Shared helpers for the literature_tools lane (reproducible conversion environments only; stdlib only).
 
 - HTTP with per-host pacing, Retry-After / X-RateLimit handling, bounded retries, and a pod-local response cache
-  (/work/cache, gzip JSON per request) that is published to Ceph as new tar files every few minutes.
-- fNIRS profile prefilter (harness.systematic_review.modality profile 'fnirs').
+  (CONVERTER_DIR, gzip JSON per request) that is published to Ceph as new tar files every few minutes.
+- fNIRS profile prefilter (workflow_support.systematic_review.modality profile 'fnirs').
 - Append-only JSONL writers on pod-local disk, copied to Ceph by the same publisher.
 """
 import gzip
@@ -20,10 +20,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = 'eegdash-fnirs500/0.1 (mailto:b.aristimunha@gmail.com)'
+UA = 'eegdash-literature_tools/0.1 (mailto:b.aristimunha@gmail.com)'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
-R5 = os.environ.get('R5', '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103')
+R5 = os.environ.get('R5', 'PATH_TO_DATA')
 JOB = os.environ.get('JOB_NAME', 'local')
 os.makedirs(CACHE, exist_ok=True)
 
@@ -214,7 +214,7 @@ def fnirs_profile():
         snap = os.environ.get('SNAP')
         if snap and snap not in sys.path:
             sys.path.insert(0, snap)
-        from harness.systematic_review import modality  # noqa: E402
+        from workflow_support.systematic_review import modality  # noqa: E402
         _PROFILE = modality.load_profile('fnirs')
     return _PROFILE
 

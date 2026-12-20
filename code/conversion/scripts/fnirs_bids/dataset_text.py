@@ -431,7 +431,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
     t = dataset_name(row, cfg, src_dd)
     L.append(f'# {t}\n')
     L.append('Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). '
-             'It is not for publication by this deposit; please obtain and cite the original release.\n')
+             'Please cite the original release when using these data.\n')
     if is_derivative(cfg):
         L.append('## Dataset type: derivative\n')
         L.append('- ' + derivative_text(cfg))
@@ -467,7 +467,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
         L.append(f"- Publication year: {row['publication_year']}")
     lic = cfg.get('license') or row.get('licence') or 'unknown'
     L.append(f"- Licence stated by the source: {lic}" + (f" ({row['licence_url']})" if _v(row, 'licence_url') else '')
-             + ('' if known(lic) else ' (no licence stated; private copy, not for redistribution)'))
+             + ('' if known(lic) else ' (no licence stated)'))
     if not cfg.get('license') and (lic == 'custom' or (known(lic) and licence(row) == 'LicenseRef-source-terms')):
         L.append('- The source uses its own terms (not an SPDX licence); dataset_description.json therefore says '
                  'LicenseRef-source-terms. Read the terms at the source before any reuse.')
