@@ -1,5 +1,8 @@
+1.0.19	2026-12-20
+  - Updated code/paper_match/match.json metadata label format and removed historical references to non-retained paths in CHANGES.
+
 1.0.18	2026-12-20
-  - Gate v3.0 whole-repository parity update: official licence, metadata/README reconciliation, recording fact coverage, directory-layout documentation, and in-place code/source/derivative hygiene.
+  - Gate v3.0 whole-repository parity update: official licence, metadata/README reconciliation, recording fact coverage, directory-layout documentation, and in-place code, sourcedata, and derivative hygiene.
 
 1.0.17	2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
@@ -20,13 +23,13 @@
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
 1.0.14	2026-11-29
-  - sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip: rewritten; the upstream subject label, which held a personal name, replaced by the BIDS subject label (sub-NN) in 278 entry names and in the participant fields of the PsychoPy .csv/.log/.psydat files; absolute Windows paths in those files reduced to paths relative to the experiment folder (home-directory paths to '~'). Recordings and behavioural values unchanged.
+  - upstream pWM_adults archive (not retained at HEAD): rewritten; the upstream subject label, which held a personal name, replaced by the BIDS subject label (sub-NN) in 278 entry names and in the participant fields of the PsychoPy .csv/.log/.psydat files; absolute Windows paths in those files reduced to paths relative to the experiment folder (home-directory paths to '~'). Recordings and behavioural values unchanged.
   - code/conversion/inputs/census_measure.json, code/track2/wave_dce.json: archive entry paths updated to the new names.
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
 1.0.13	2026-11-29
   - SNIRF metadata scrubbed in 38 BIDS recording(s): MeasurementDate set to 1 January of the recording year (77 tag(s) over tree and archives). Signal data unchanged.
-  - sourcedata/unipd_10.25430_researchdata.cab.unipd.it.00001405/pWM_adults.zip: rewritten; 39 SNIRF file(s) with MeasurementDate set to 1 January. Other entries unchanged.
+  - upstream pWM_adults archive (not retained at HEAD): rewritten; 39 SNIRF file(s) with MeasurementDate set to 1 January. Other entries unchanged.
   - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
   - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
@@ -74,7 +77,7 @@
 
 1.0.2	2026-11-08
   - Paper/report match: code/paper_match/ (match.json: the match made against commit 1f73e4d2a97b; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.25430_researchdata.cab.unipd.it.00001405.txt, LICENSE.txt (CC-BY).
+  - plain-text paper metadata (not retained at HEAD): added: 10.25430_researchdata.cab.unipd.it.00001405.txt, LICENSE.txt (CC-BY).
   - code/facts.json: facts from the paper/report appended with their provenance.
 
 1.0.1	2026-11-06
