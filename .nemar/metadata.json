@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults: phonological working memory fNIRS recordings in Italian adults",
-  "description": "A BIDS-NIRS release of continuous-wave functional near-infrared spectroscopy (fNIRS) recordings acquired from 38 Italian adults during a phonological working memory task. Recordings were sampled at 5.2083 Hz across 156 channels at two wavelengths and stored in SNIRF format. The release is converted from the public Research Data Unipd dataset 'pWM-adults' and includes quality-control and optode montage derivatives.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 156 optical channels at two wavelengths and a sampling rate of 5.2083 Hz while participants performed a phonological working memory task (task-pWMAd). Recordings were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. One source recording was excluded because its file lacked probe geometry.",
+  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 38 Italian adults performing a phonological working memory task (pWMAd). Data were acquired with 156 channels at two wavelengths and a 5.20833 Hz sampling rate. It is a BIDS-NIRS (SNIRF) conversion of the public Research Data Unipd release \"pWM-adults\", and includes optode montage and quality-control derivatives.",
+  "methods_description": "Continuous-wave fNIRS recordings with 156 optical channels at two wavelengths, sampled at 5.20833 Hz, one recording per participant during a phonological working memory task. Data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. Measurement dates were coarsened to year level.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,22 +14,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "phonological working memory"
     },
     {
-      "term": "SNIRF"
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     },
     {
       "term": "adults"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -68,5 +67,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0ffdae031cae06ec1ca3bb224a3f1e9c87ad3f2e67e992aadaf8bebcf9d01ed4"
+  "source_hash": "da13b1fbfc39bf70b75be62768c0a9f823f6643951108b0b839e849466c292e2"
 }
