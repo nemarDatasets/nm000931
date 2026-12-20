@@ -26,7 +26,7 @@ for r in csv.DictReader(open(sys.argv[1]),delimiter='\t'):
         t=re.sub(r'\s+',' ',row['dataset_title']).strip()
         try:
             import json as _j
-            t=_j.load(open(f"<CONVERTER_DIR>/work/{sys.argv[2]}/bids/dataset_description.json"))['Name'].replace(' (fNIRS)','')
+            t=_j.load(open(f"<CONVERTER_DIR>/{sys.argv[2]}/bids/dataset_description.json"))['Name'].replace(' (fNIRS)','')
         except Exception: pass
         print((f"https://doi.org/{doi} " if doi else (row['url']+' '))+f"({row['repository']} {idp}, {t[:120]}; licence {row['licence']})")
         print(idp); print(doi or idp); print(t[:60])
@@ -58,7 +58,7 @@ export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=gc.auto GIT_CONFIG_VALUE_0=0 GIT_CONF
 [ -e $W/NEVER_PUBLISH ] || echo "bids-nirs-conv $(date -u +%FT%TZ): staged BIDS-NIRS deposit" > $W/NEVER_PUBLISH
 [ -d $W/PUBLISH_ONCE.d ] || mkdir $W/PUBLISH_ONCE.d
 [ -z "$(ls -A $W/PUBLISH_ONCE.d)" ] || hold "PUBLISH_ONCE.d not empty"
-[ -e $W/PUBLISH_DISABLED ] || echo "bids-nirs-conv $(date -u +%FT%TZ): private deposit, never publish" > $W/PUBLISH_DISABLED
+[ -e $W/PUBLISH_DISABLED ] || echo "bids-nirs-conv $(date -u +%FT%TZ): staged BIDS-NIRS deposit" > $W/PUBLISH_DISABLED
 [ -e $W/UPLOADED_PRIVATE ] && [ -e $W/VERIFY_OK ] && { say "DEP_DONE already (UPLOADED_PRIVATE + VERIFY_OK) $(cat $W/NEMAR_ID)"; exit 0; }
 RESUME=0
 if [ -e $W/NEMAR_ID ] || [ -e $T/.nemar ]; then
@@ -164,7 +164,7 @@ PIH=$(grep PRIVINV_HIT $DUP | grep -oE "nm0[0-9]{5}" | sort -u | grep -v -E "^($
 say "dupcheck private inventory (cached, $(ls $PIV/dd 2>/dev/null | wc -l) files): hits='${PIH}' $(grep -c PRIVINV_HIT $DUP) lines"
 [ -z "$PIH" ] && ! grep PRIVINV_HIT $DUP | grep -q private_inventory.json || hold "private inventory mentions this dataset: $PIH (see $DUP)"
 # dep1027herff: lane_events markers (another lane already verified this source?) - names + content
-EV0=<PATH_TO_DATA>/work/events
+EV0=<PATH_TO_DATA>/events
 for s in "${TERMS[@]}" "$SHORT"; do grep -l -i -F "$s" $EV0/* 2>/dev/null | sed "s#^#LANE_EVENT_HIT term=$s file=#" >> $DUP; done
 ls $EV0 2>/dev/null | grep -i -F "$SHORT" | sed "s#^#LANE_EVENT_HIT name=#" >> $DUP
 say "dupcheck lane_events ($(ls $EV0 | wc -l) markers): $(grep -c LANE_EVENT_HIT $DUP) hits"
