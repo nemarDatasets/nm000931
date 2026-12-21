@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults (Benavides-Varela, 2024)",
-  "description": "A BIDS-NIRS conversion of the pWM-adults dataset, containing continuous-wave fNIRS (SNIRF) recordings from 38 adult participants performing a working memory task (task-pWMAd). Recordings have 156 channels at two wavelengths, sampled at 5.20833 Hz. The release is derived from the public Research Data Unipd deposit and includes optode montage and automated quality-control derivatives.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 156 optical channels at two wavelengths and a sampling rate of 5.20833 Hz, with one recording per participant. Time series, probe coordinates and event onsets were converted to BIDS-NIRS SNIRF without filtering, resampling or rescaling.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of 38 adult participants performing a working memory task (pWMAd), originally released through Research Data Unipd. This BIDS-NIRS release contains continuous-wave SNIRF recordings with 156 channels at two wavelengths, sampled at 5.20833 Hz, along with optode montage coordinates and event definitions.",
+  "methods_description": "Continuous-wave fNIRS recordings were acquired with 156 optical channels at two wavelengths and a sampling rate of 5.20833 Hz. Data were converted to BIDS-NIRS SNIRF format without filtering, resampling, or rescaling. Study approval came from the university's ethics committee for psychological research.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,7 +14,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "Memory, Short-Term",
@@ -65,5 +65,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "873395f65c5a70bec0811234304ed4d3b45a3c0118cdcc87b2ecf853ab349dea"
+  "source_hash": "0b63ceb7f2397bf16ccda0918811768ebc9dc07f3ee3d9a51dd3dde68406e46d"
 }
