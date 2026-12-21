@@ -1,12 +1,12 @@
 """fNIRS dataset -> paper linking, collection routes (reproducible conversion environment; stdlib only; polite per-host pacing via common.http).
 
-    python3 papers_collect.py repo      -> <DATA_ROOT>/papers/r1_repo.jsonl      (route 1: repository metadata + files on disk)
-    python3 papers_collect.py reverse   -> <DATA_ROOT>/papers/r2_reverse.jsonl   (route 2: Europe PMC full text / Crossref
+    python3 papers_collect.py repo      -> DATA_ROOT/papers/r1_repo.jsonl      (route 1: repository metadata + files on disk)
+    python3 papers_collect.py reverse   -> DATA_ROOT/papers/r2_reverse.jsonl   (route 2: Europe PMC full text / Crossref
                                                                          relation / DataCite citations)
-    python3 papers_collect.py title     -> <DATA_ROOT>/papers/r3_title.jsonl     (route 3: Crossref + Europe PMC title/author/year)
+    python3 papers_collect.py title     -> DATA_ROOT/papers/r3_title.jsonl     (route 3: Crossref + Europe PMC title/author/year)
 
 One JSON line per (cid, reference): {cid, route, kind (doi/pmcid/pmid/url), value, relation, source, evidence}.
-Each route also writes <route>.done with request statistics. HTTP cache: <CONVERTER_DIR>, saved as <DATA_ROOT>/papers/cache/<job>.tar.
+Each route also writes <route>.done with request statistics. HTTP cache: <CONVERTER_DIR>, saved as DATA_ROOT/papers/cache/<job>.tar.
 OpenAlex is NOT called here (shared no-key budget is $0.10/day per IP); candidate DOIs are resolved in papers_link.py
 with free singleton gets.
 """

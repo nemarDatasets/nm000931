@@ -449,7 +449,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
         L.append('## Original description (repository metadata, shortened)\n')
         dsc = scrub(row['description_short'].strip())
         if dsc.endswith('...'):
-            dsc = dsc[:-3].rstrip() + ' [...]'
+            dsc = dsc[:-3].rstrip() + '...'
         L.append(dsc + '\n')
     L.append('## Source\n')
     L.append(f"- Repository: {row.get('repository')} ({row.get('cid')})")

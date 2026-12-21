@@ -1,12 +1,12 @@
 """fNIRS dataset -> paper linking: resolve, score, pick, fill from OA full text (reproducible conversion environment; stdlib + common.http).
 
-    python3 papers_link.py link     -> <DATA_ROOT>/papers/{papers.resolved.jsonl, links.scored.jsonl}
-    python3 papers_link.py fill     -> <DATA_ROOT>/papers/{fulltext/<pmcid|key>.json, fill.jsonl}
-    python3 papers_link.py write    -> <DATA_ROOT>/census/{paper_links.csv, fnirs_datasets_papers.csv, PAPERS.md} + gap counts
+    python3 papers_link.py link     -> DATA_ROOT/papers/{papers.resolved.jsonl, links.scored.jsonl}
+    python3 papers_link.py fill     -> DATA_ROOT/papers/{fulltext/<pmcid|key>.json, fill.jsonl}
+    python3 papers_link.py write    -> DATA_ROOT/census/{paper_links.csv, fnirs_datasets_papers.csv, PAPERS.md} + gap counts
 
-Inputs: <DATA_ROOT>/papers/r1_repo.jsonl, r2_reverse.jsonl, r3_title.jsonl, r4_exa.jsonl (optional), <DATA_ROOT>/literature/leads.tsv,
-<DATA_ROOT>/extra/literature/leads.*.tsv (+papers.extra.jsonl), census paper_doi (gold / DataCite / text / title match),
-<DATA_ROOT>/verify/candidates.jsonl 'papers' (PMC ids from the literature harvest).
+Inputs: DATA_ROOT/papers/r1_repo.jsonl, r2_reverse.jsonl, r3_title.jsonl, r4_exa.jsonl (optional), DATA_ROOT/literature/leads.tsv,
+DATA_ROOT/extra/literature/leads.*.tsv (+papers.extra.jsonl), census paper_doi (gold / DataCite / text / title match),
+DATA_ROOT/verify/candidates.jsonl 'papers' (PMC ids from the literature harvest).
 Paper metadata: OpenAlex singleton GET /works/doi:<doi> (free; no search calls), fallback Crossref /works/<doi>,
 Europe PMC for PMID/PMCID. Full text: Europe PMC fullTextXML (PMC OA subset), else the OpenAlex best OA location
 (landing HTML or PDF through pypdf when available).
@@ -472,7 +472,7 @@ def get_fulltext(paper):
                 if os.path.exists(pc):
                     data = open(pc, 'rb').read()
                 else:
-                    req = urllib.request.Request(u, headers={'User-Agent': 'eegdash-literature_tools/0.1 (mailto:%s)' % MAILTO})
+                    req = urllib.request.Request(u, headers={'User-Agent': 'bids-nirs-tools/0.1 (mailto:%s)' % MAILTO})
                     time.sleep(1.0)
                     data = urllib.request.urlopen(req, timeout=40).read(40_000_000)
                     if data[:4] == b'%PDF':

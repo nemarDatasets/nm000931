@@ -6,31 +6,31 @@
         850
       ],
       "confidence": "stated",
-      "source": "Source SNIRF nirs/probe/wavelengths; g3c-insp-padova inspection and census g3c-meas-p1405",
+      "source": "Source SNIRF nirs/probe/wavelengths; SNIRF probe metadata and recording census",
       "quote": "wavelengths array([760.,850.]); 38 of 39 headers specify these wavelengths; one header omits them"
     },
     "sampling_frequency": {
       "value": 5.2083,
       "confidence": "derived-from-data",
-      "source": "SNIRF time vector census g3c-meas-p1405",
+      "source": "SNIRF time vector recording time-vector census",
       "quote": "39 recordings fs=5.2083 Hz"
     },
     "channel_kinds": {
       "value": "raw continuous-wave optical intensity; 156 channels (78 pairs times 2 wavelengths)",
       "confidence": "stated",
-      "source": "SNIRF measurementList dataType and census g3c-meas-p1405",
+      "source": "SNIRF measurementList dataType and recording time-vector census",
       "quote": "data_types=[1], n_series=156, n_pairs=78"
     },
     "layout": {
       "value": "24 sources and 29 detectors; coordinates stored in cm",
       "confidence": "stated",
-      "source": "SNIRF probe sourcePos3D/detectorPos3D and metaDataTags; g3c-insp-padova",
+      "source": "SNIRF probe sourcePos3D/detectorPos3D and metaDataTags; SNIRF metadataTags inspection",
       "quote": "LengthUnit=cm; census n_sources=24 n_detectors=29"
     },
     "device": {
       "value": "not stated in inspected source metadata",
       "confidence": "stated",
-      "source": "g3c-insp-padova metadataTags inspection",
+      "source": "SNIRF metadataTags inspection metadataTags inspection",
       "quote": "AppName=snirf-homer3; no ManufacturerName or Model present; rate and wavelengths alone do not identify hardware"
     },
     "participants.population": {

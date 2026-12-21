@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """fNIRS census, curation pass: optode/channel POSITION evidence, short channels and data units per record.
 
-Read-only on <DATA_ROOT>/data. Runs inside reproducible conversion environments (census_run.sh positions N). One JSON per record in <out>/rec/.
+Read-only on DATA_ROOT/data. Runs inside reproducible conversion environments (census_run.sh positions N). One JSON per record in <out>/rec/.
 
 For every downloaded record the scanner lists all files (archives included, nested up to depth 3) and:
   * classifies file NAMES that carry positions: BIDS *_optodes.tsv / *_coordsystem.json, NIRx *_probeInfo.mat / *.tpl /

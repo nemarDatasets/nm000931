@@ -1,9 +1,9 @@
-"""Shared helpers for the literature_tools lane (reproducible conversion environments only; stdlib only).
+"""Shared helpers for the conversion scripts (reproducible conversion environments only; stdlib only).
 
 - HTTP with per-host pacing, Retry-After / X-RateLimit handling, bounded retries, and a pod-local response cache
-  (<CONVERTER_DIR>, gzip JSON per request) that is published to Ceph as new tar files every few minutes.
+  (<CONVERTER_DIR>, gzip JSON per request) that is saved locally as new tar files every few minutes.
 - fNIRS profile prefilter (workflow_support.systematic_review.modality profile 'fnirs').
-- Append-only JSONL writers on pod-local disk, copied to Ceph by the same publisher.
+- Append-only JSONL writers on pod-local disk, saved to output directory by the same publisher.
 """
 import gzip
 import hashlib
@@ -20,10 +20,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = 'eegdash-literature_tools/0.1 (mailto:maintainer@example.org)'
+UA = 'bids-nirs-tools/0.1 (mailto:maintainer@example.org)'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
-<DATA_ROOT> = os.environ.get('R5', 'PATH_TO_DATA')
+DATA_ROOT = os.environ.get('R5', 'PATH_TO_DATA')
 JOB = os.environ.get('JOB_NAME', 'local')
 os.makedirs(CACHE, exist_ok=True)
 

@@ -1,6 +1,6 @@
 """Zenodo harvest -> 'what found what' table for ZENODO-API.md (offline).
 
-    python3 zenodo_report.py <DATA_ROOT> > <DATA_ROOT>/zenodo/harvest/report.md
+    python3 zenodo_report.py DATA_ROOT > DATA_ROOT/zenodo/harvest/report.md
 Per query family: hits, records read, records passing the fNIRS profile, gold records (by record or concept id),
 records not known to the 1103 lane (gold/REJECTED/extra rows), and records that ended VERIFIED_TS.
 """
@@ -13,7 +13,7 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from common import read_jsonl  # noqa: E402
 
-<DATA_ROOT> = sys.argv[1]
+DATA_ROOT = sys.argv[1]
 R = 'PATH_TO_DATA'
 recs = {}
 for fn in ('records.jsonl', 'records2.jsonl'):

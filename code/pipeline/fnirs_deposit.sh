@@ -232,7 +232,7 @@ if [ "$HEAD" = "$RMAIN" ]; then MAINOK=1; else
 fi
 anx "git annex find --include='*' --format='\${key}\t\${bytesize}\t\${file}\n'" > $D/annexed.tsv
 NA=$(grep -c . $D/annexed.tsv)
-python3 $H/b3w8_pennepi_s3check.py $NM $D/s3_objects.tsv <CONVERTER_DIR> > $D/s3check.log 2>&1; rm -f <CONVERTER_DIR>
+python3 $H/s3_objects_check.py $NM $D/s3_objects.tsv <CONVERTER_DIR> > $D/s3check.log 2>&1; rm -f <CONVERTER_DIR>
 S3R=$(python3 - $D <<'PYX'
 import os,sys
 D=sys.argv[1]; s3={}
