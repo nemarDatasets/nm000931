@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults (Benavides-Varela, 2024)",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adult participants performing a phonological working memory task (pWM-adults). It is a BIDS-NIRS conversion in SNIRF format of the public Research Data Unipd release. Each recording has 156 optical channels at two wavelengths, sampled at 5.20833 Hz, with events, optode coordinates and a montage derivative.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 156 channels at two wavelengths and a 5.20833 Hz sampling rate, with one recording per subject during the pWMAd task. Data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
+  "description": "A BIDS-NIRS conversion of the pWM-adults dataset, containing continuous-wave fNIRS recordings from 38 adult participants performing a working memory task (task-pWMAd). Data were acquired with 156 optical channels at two wavelengths and a sampling rate of 5.20833 Hz, and are stored in SNIRF format with optode montage coordinates and event annotations. The release is derived from the public Research Data Unipd deposit.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 156 channels across two wavelengths at 5.20833 Hz, one recording per subject. Conversion to BIDS-NIRS SNIRF was done without filtering, resampling, or rescaling, and the measurement dates were coarsened to the year.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,7 +14,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "Memory, Short-Term",
@@ -23,10 +23,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     },
     {
-      "term": "phonological working memory"
+      "term": "adults"
     },
     {
-      "term": "adults"
+      "term": "SNIRF"
     },
     {
       "term": "BIDS-NIRS"
@@ -68,5 +68,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "88e5f3b728b67150fd85a77782835a6bea8d122c9ed29cd86040a424f22d6df0"
+  "source_hash": "aa84e0aeb5a98c49f66997ea4a35272eb51e4f1be5a71365ee6df8a4f3d5a2b2"
 }
