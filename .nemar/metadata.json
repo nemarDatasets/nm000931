@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "pWM-adults: phonological working memory fNIRS recordings in Italian adults",
+  "title": "pWM-adults (Benavides-Varela, 2024)",
   "description": "A BIDS-NIRS conversion of the pWM-adults dataset, containing continuous-wave fNIRS recordings from 38 Italian adults performing a phonological working memory task. Each recording has 156 optical channels at two wavelengths, sampled at 5.20833 Hz and stored in SNIRF format. The release includes optode montage coordinates and an automated quality-control derivative.",
   "methods_description": "Continuous-wave fNIRS was recorded with 156 channels at two wavelengths and a 5.20833 Hz sampling rate during a phonological working memory task (task-pWMAd). The upstream data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
