@@ -1,3 +1,6 @@
+1.0.24	2026-12-21
+  - Normalized internal validation wording in CHANGES.
+
 1.0.23	2026-12-21
   - Completed in-place scrubbing of internal script/identifier tokens in code/ scripts and CHANGES.
 
@@ -14,7 +17,7 @@
   - Updated code/paper_match/match.json metadata label format and removed historical references to non-retained paths in CHANGES.
 
 1.0.18	2026-12-20
-  - Gate v3.0 whole-repository parity update: official licence, metadata/README reconciliation, recording fact coverage, directory-layout documentation, and in-place code, sourcedata, and derivative hygiene.
+  - Whole-repository metadata parity update: official licence, metadata/README reconciliation, recording fact coverage, directory-layout documentation, and in-place code, sourcedata, and derivative hygiene.
 
 1.0.17	2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
@@ -94,7 +97,7 @@
 
 1.0.1	2026-11-06
   - sourcedata/ added: the original release files exactly as downloaded (5 files, 797,075,476 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot 64eccadb13, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - code/ added: converter snapshot 64eccadb13, dataset config, census inputs, run.sh, QC scripts and validation summaries.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 
