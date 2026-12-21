@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults (Benavides-Varela, 2024)",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of 38 adult participants performing a working memory task (pWMAd), originally released through Research Data Unipd. This BIDS-NIRS release contains continuous-wave SNIRF recordings with 156 channels at two wavelengths, sampled at 5.20833 Hz, along with optode montage coordinates and event definitions.",
-  "methods_description": "Continuous-wave fNIRS recordings were acquired with 156 optical channels at two wavelengths and a sampling rate of 5.20833 Hz. Data were converted to BIDS-NIRS SNIRF format without filtering, resampling, or rescaling. Study approval came from the university's ethics committee for psychological research.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adult participants performing a phonological working memory task (pWM-adults). It is a BIDS-NIRS conversion in SNIRF format of the public Research Data Unipd release. Each recording has 156 optical channels at two wavelengths, sampled at 5.20833 Hz, with events, optode coordinates and a montage derivative.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 156 channels at two wavelengths and a 5.20833 Hz sampling rate, with one recording per subject during the pWMAd task. Data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,6 +21,9 @@
       "subject_scheme": "MeSH",
       "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+    },
+    {
+      "term": "phonological working memory"
     },
     {
       "term": "adults"
@@ -65,5 +68,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0b63ceb7f2397bf16ccda0918811768ebc9dc07f3ee3d9a51dd3dde68406e46d"
+  "source_hash": "88e5f3b728b67150fd85a77782835a6bea8d122c9ed29cd86040a424f22d6df0"
 }
