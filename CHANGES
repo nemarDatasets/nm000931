@@ -1,3 +1,6 @@
+1.0.20	2026-12-21
+  - Removed FactsProvenance blocks from all 38 *_nirs.json sidecars, scrubbed internal workflow/infrastructure strings across derivatives/ and code/ in place, and restored valid Python syntax in code/ scripts.
+
 1.0.19	2026-12-20
   - Updated code/paper_match/match.json metadata label format and removed historical references to non-retained paths in CHANGES.
 

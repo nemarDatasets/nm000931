@@ -148,15 +148,15 @@ def jget(url, **kw):
 
 
 class Publisher:
-    """Copies pod-local outputs to Ceph every `every` seconds (new files only, atomic rename)."""
+    """Copies pod-local outputs to storage every `every` seconds (new files only, atomic rename)."""
 
-    def __init__(self, local_out, ceph_out, every=300):
-        self.local_out, self.ceph_out, self.every = local_out, ceph_out, every
+    def __init__(self, local_out, storage_out, every=300):
+        self.local_out, self.storage_out, self.every = local_out, storage_out, every
         self.last = time.time()
         self.n = 0
         self.cache_seen = set()
         os.makedirs(local_out, exist_ok=True)
-        os.makedirs(ceph_out, exist_ok=True)
+        os.makedirs(storage_out, exist_ok=True)
 
     def maybe(self, force=False):
         if not force and time.time() - self.last < self.every:
@@ -165,7 +165,7 @@ class Publisher:
         for fn in os.listdir(self.local_out):
             src = os.path.join(self.local_out, fn)
             if os.path.isfile(src):
-                dst = os.path.join(self.ceph_out, fn)
+                dst = os.path.join(self.storage_out, fn)
                 shutil.copyfile(src, dst + '.part')
                 os.replace(dst + '.part', dst)
         new = []
@@ -183,9 +183,9 @@ class Publisher:
                     t.add(f, arcname=os.path.relpath(f, CACHE))
             os.replace(dst + '.part', dst)
             self.cache_seen.update(os.path.basename(f) for f in new)
-        with open(os.path.join(self.ceph_out, f'stats-{JOB}.json.part'), 'w') as f:
+        with open(os.path.join(self.storage_out, f'stats-{JOB}.json.part'), 'w') as f:
             json.dump({**STATS, 'time': time.strftime('%FT%TZ', time.gmtime())}, f, indent=1)
-        os.replace(os.path.join(self.ceph_out, f'stats-{JOB}.json.part'), os.path.join(self.ceph_out, f'stats-{JOB}.json'))
+        os.replace(os.path.join(self.storage_out, f'stats-{JOB}.json.part'), os.path.join(self.storage_out, f'stats-{JOB}.json'))
 
 
 def restore_cache(prefixes=()):

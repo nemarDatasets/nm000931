@@ -367,9 +367,9 @@ for r in rows:
     orig = ('openneuro:ds' + m.group(2)) if m.group(1) == 'on' else NEMAR_KNOWN.get('nm' + m.group(2))
     if orig and orig in by:
         mark_dup(r, orig, 'NEMAR copy of ' + orig)
-# GitHub mirrors of OpenNeuro (OpenNeuroDatasets/dsNNNNNN) and NEMAR (nemarDatasets/onNNNNNN) = the OpenNeuro dataset
+# GitHub mirrors of OpenNeuro (OpenNeuroDatasets/dsNNNNNN) and NEMAR (nemar-datasets/onNNNNNN) = the OpenNeuro dataset
 for r in rows:
-    m = re.match(r'github:(openneurodatasets/ds|nemardatasets/on)(\d{6})$', r['cid'])
+    m = re.match(r'github:(openneurodatasets/ds|nemar-datasets/on)(\d{6})$', r['cid'])
     if not m or r['class'] == 'DUPLICATE':
         continue
     for orig in ('openneuro:ds' + m.group(2), 'github:openneurodatasets/ds' + m.group(2)):

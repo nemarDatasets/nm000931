@@ -86,7 +86,7 @@ DEVICE_RX = [
     ('Wearable/custom', r'custom[- ]built|in[- ]house\s+(?:fnirs|nirs)|wearable\s+fnirs'),
 ]
 DEVICE_RXC = [(lab, re.compile(rx, re.I)) for lab, rx in DEVICE_RX]
-MODALITY_RX = [('EEG', r'\beeg\b|electroencephalo'), ('fMRI', r'\bfmri\b|functional mri|\bbold\b'), ('MRI', r'\bmri\b|\bt1w\b|anat/'),
+MODALITY_RX = [('EEG', r'\beeg\b|electroenstoragealo'), ('fMRI', r'\bfmri\b|functional mri|\bbold\b'), ('MRI', r'\bmri\b|\bt1w\b|anat/'),
                ('ECG', r'\becg\b|\bekg\b|electrocardio|heart rate'), ('EMG', r'\bemg\b|electromyo'), ('eye-tracking', r'eye[- ]?track|gaze|pupil'),
                ('EDA', r'\beda\b|\bgsr\b|skin conductance|electrodermal'), ('motion/IMU', r'accelerom|\bimu\b|motion capture|kinematic'),
                ('respiration', r'respirat|breathing belt'), ('MEG', r'\bmeg\b'), ('TMS/tDCS', r'\btms\b|tdcs|transcranial')]

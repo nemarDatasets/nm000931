@@ -999,7 +999,7 @@ SUPP_NAME = re.compile(r'(?i)((^|[/!_ ])(table[_ ]?s?\d|data[_ ]sheet[_ ]?\d|moe
                        r'(^|[/!])s\d{1,2}[ _])')
 OXIMETRY = re.compile(r'(?i)(rso2|sto2|\btsi\b|scto2|crso2|oximetr|\bbaby\s?\d|\bpatient\s?\d|\binfant\s?\d)')
 HZ_TXT = re.compile(r'(?i)(?:sampl\w*|recorded|acquired|frequency|rate)[^.]{0,60}?(\d{1,3}(?:\.\d+)?)\s?hz|(\d{1,3}(?:\.\d+)?)\s?hz[^.]{0,40}?sampl')
-OTHER_MOD = re.compile(r'(?i)\b(eeg|electroencephalogra|meg|ecg|emg|eye[- ]?track|pupil|fmri|mri|accelerometer|imu)\b')
+OTHER_MOD = re.compile(r'(?i)\b(eeg|electroenstoragealogra|meg|ecg|emg|eye[- ]?track|pupil|fmri|mri|accelerometer|imu)\b')
 DOT_TD = re.compile(r'(?i)diffuse optical tomography|\bdot\b|time[- ]domain|td[- ]nirs|frequency[- ]domain|\bdcs\b|diffuse correlation|hd-dot')
 
 

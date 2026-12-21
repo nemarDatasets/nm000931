@@ -265,7 +265,7 @@ def fs(doc, out):
         for s in sentences(text):
             if not re.search(r'nirs|near[- ]infrared|optical|optode|hemodynamic|haemodynamic|NIRSport|ETG|channel|system|device', s, re.I):
                 continue
-            if re.search(r'\bEEG\b|electroenceph|ECG|EMG|eye[- ]track', s) and not re.search(r'nirs|optical', s, re.I):
+            if re.search(r'\bEEG\b|electroenstorage|ECG|EMG|eye[- ]track', s) and not re.search(r'nirs|optical', s, re.I):
                 continue
             for r_ in rx:
                 m = r_.search(s)

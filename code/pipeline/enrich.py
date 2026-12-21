@@ -45,8 +45,8 @@ import zipfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-<DATA_ROOT> = 'PATH_TO_DATA'
-<CONVERTER_DIR> = 'PATH_TO_DATA'
+DATA_ROOT = 'PATH_TO_DATA'
+CONVERTER_DIR = 'PATH_TO_DATA'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 HERE = os.path.dirname(os.path.abspath(__file__))

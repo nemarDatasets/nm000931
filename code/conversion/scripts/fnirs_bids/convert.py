@@ -47,7 +47,7 @@ from .snirf_io import (apply_type_override, read_snirf, read_snirf_all_blocks, s
 from .stage import Stager
 
 DATA_ROOT = 'PATH_TO_DATA'
-<CONVERTER_DIR> = 'PATH_TO_DATA'
+CONVERTER_DIR = 'PATH_TO_DATA'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 FORMAT_PRIORITY = ['snirf', 'nirs', 'nirx']
