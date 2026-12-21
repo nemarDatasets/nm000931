@@ -138,7 +138,7 @@ def description(row, plan, commit, cfg, src_dd=None):
         'License': cfg.get('license') or licence(row),
         'Authors': authors or ['n/a'],
         'ReferencesAndLinks': refs,
-        'GeneratedBy': [{'Name': 'fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)',
+        'GeneratedBy': [{'Name': 'BIDS-NIRS conversion scripts (code/conversion/scripts/fnirs_bids)',
                          'Version': commit, 'CodeURL': CONVERTER_URL,
                          'Description': 'Conversion of the public release to BIDS-NIRS for BIDS distribution'}],
         'SourceDatasets': [{k: v for k, v in (('DOI', (doi_url(sdoi) or '').replace('https://doi.org/', 'doi:') or None),
