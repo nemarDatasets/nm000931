@@ -11,7 +11,7 @@
   "D": {
    "base_commit": "91dd18cefa25dc15300d6328b844df7642757f43",
    "code_manifest_sha256": "0ea1acebeb08380de4b0a42187fceec2746c5332df885b4934eab0c12791babd",
-   "code_version": "geomd0_v4",
+   "code_version": "fnirs-montage v1.0.0",
    "files_sha256": {
     "derivatives/fnirs-montage/README.md": "da86716f35ef6dd09282dcb03bccf89a5a047dbbb95ea6ebbe44c7b02a7a3b10",
     "derivatives/fnirs-montage/dataset_description.json": "b4d86c068dc283302bf17a306bbb69051a03905160957ed2955bfd3deaa6c980",
@@ -100,7 +100,7 @@
    "manifest_sha256": "584a2155d39dc63839dbe923b904f1cc03a67b60b2632caf8c8f363e18366d94",
    "path": "PATH_TO_DATA",
    "qa": {
-    "detail": "PASS entry tiers ['T4'] (entry code geomd0_v4, utc 2026-11-11T19:02:00Z, status final under the revised rule: every READY tree of this code )",
+    "detail": "PASS entry tiers ['T4'] (entry code fnirs-montage v1.0.0, utc 2026-11-11T19:02:00Z, status final under the revised rule: every READY tree of this code )",
     "pass_json": "PATH_TO_DATA",
     "pass_json_sha256": "dd4acdb1e030bdc5908b09133857b80a8f4ad7d90acb021076fbaa1bf788e77d",
     "state": "pass"
@@ -608,10 +608,10 @@
   "D": {
    "base_commit": "91dd18cefa25dc15300d6328b844df7642757f43",
    "bytes": 184129,
-   "code_version": "geomd0_v4",
+   "code_version": "fnirs-montage v1.0.0",
    "n_files": 83,
    "qa": {
-    "detail": "PASS entry tiers ['T4'] (entry code geomd0_v4, utc 2026-11-11T19:02:00Z, status final under the revised rule: every READY tree of this code )",
+    "detail": "PASS entry tiers ['T4'] (entry code fnirs-montage v1.0.0, utc 2026-11-11T19:02:00Z, status final under the revised rule: every READY tree of this code )",
     "pass_json": "PATH_TO_DATA",
     "pass_json_sha256": "dd4acdb1e030bdc5908b09133857b80a8f4ad7d90acb021076fbaa1bf788e77d",
     "state": "pass"
