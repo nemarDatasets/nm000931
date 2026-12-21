@@ -1,5 +1,8 @@
+1.0.22	2026-12-21
+  - Removed internal workflow token references from CHANGES.
+
 1.0.21	2026-12-21
-  - Aligned dataset Name, README H1, and metadata title to 'pWM-adults (Benavides-Varela, 2024)' (Pass-3 upstream match) and scrubbed remaining geomd0/lane/dep1024/subject_map tokens across derivatives/fnirs-montage/ and code/ in place.
+  - Aligned dataset Name, README H1, and metadata title to 'pWM-adults (Benavides-Varela, 2024)' (Pass-3 upstream match) and scrubbed remaining internal workflow and identifier-mapping tokens across derivatives/fnirs-montage/ and code/ in place.
 
 1.0.20	2026-12-21
   - Removed FactsProvenance blocks from all 38 *_nirs.json sidecars, scrubbed internal workflow/infrastructure strings across derivatives/ and code/ in place, and restored valid Python syntax in code/ scripts.
