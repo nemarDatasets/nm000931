@@ -1,9 +1,0 @@
-# Source provenance
-
-- Source title: pWM-adults
-- Source DOI: https://doi.org/10.25430/researchdata.cab.unipd.it.00001405 (Version `2024-10-23`)
-- Source URL: https://researchdata.cab.unipd.it/1405/
-- Creators (repository metadata): Benavides-Varela, Silvia
-- Licence: CC-BY-4.0
-
-Original upstream archives, non-BIDS native files, auxiliary documents, and subject-mapping crosswalks are omitted from `sourcedata/` in this BIDS deposit and remain available from the upstream repository above.
