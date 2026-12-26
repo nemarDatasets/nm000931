@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults (Benavides-Varela, 2024)",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adult participants performing a prosody working memory task (pWM-adults). Data are provided in BIDS-NIRS SNIRF format, with 156 optical channels recorded at 5.20833 Hz per participant. It is a BIDS conversion of the public Research Data Unipd release, with event definitions, optode montage coordinates and quality-control derivatives.",
+  "description": "A BIDS-NIRS conversion of the pWM-adults dataset, containing continuous-wave fNIRS recordings from 38 adult participants performing a phonological working memory task. Recordings were acquired with 156 optical channels at two wavelengths and a sampling rate of 5.20833 Hz, and are provided in SNIRF format with optode montage coordinates and quality-control derivatives.",
   "methods_description": "Continuous-wave fNIRS was recorded with 156 channels at two wavelengths and a sampling rate of 5.20833 Hz, one recording per participant (task-pWMAd). Conversion to BIDS-NIRS SNIRF was done without filtering, resampling or rescaling. Measurement dates were replaced with placeholders.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -14,10 +14,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "Memory, Short-Term",
@@ -26,13 +23,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     },
     {
-      "term": "prosody"
+      "term": "phonological working memory"
     },
     {
       "term": "adults"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -71,5 +68,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9c9481e34a0d4c4a3eb1de7635acec5eb5a345a11d366e13a3192cccd182dbb1"
+  "source_hash": "baa4d92a08369c671371f6f88446f3b99069d584d9407a1b0a23f9704af76347"
 }
