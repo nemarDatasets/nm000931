@@ -18,7 +18,7 @@
   - Removed internal provenance blocks from all 38 *_nirs.json sidecars, scrubbed internal workflow/infrastructure strings across derivatives/ and code/ in place, and restored valid Python syntax in code/ scripts.
 
 1.0.19	2026-12-20
-  - Updated code/paper_match/match.json metadata label format and removed historical references to non-retained paths in CHANGES.
+  - Updated internal paper-match directory (removed)match.json metadata label format and removed historical references to non-retained paths in CHANGES.
 
 1.0.18	2026-12-20
   - Whole-repository metadata parity update: official licence, metadata/README reconciliation, recording fact coverage, directory-layout documentation, and in-place code, sourcedata, and derivative hygiene.
@@ -95,12 +95,12 @@
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.2	2026-11-08
-  - Paper/report match: code/paper_match/ (match.json: the match made against commit 1f73e4d2a97b; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match: internal paper-match directory (removed) (match.json: the match made against commit 1f73e4d2a97b; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - plain-text paper metadata (not retained at HEAD): added: 10.25430_researchdata.cab.unipd.it.00001405.txt, LICENSE.txt (CC-BY).
   - code/facts.json: facts from the paper/report appended with their provenance.
 
 1.0.1	2026-11-06
-  - sourcedata/ added: the original release files exactly as downloaded (5 files, 797,075,476 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - sourcedata/ added: the original release files exactly as downloaded (5 files, 797,075,476 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (upstream release metadata (sourcedata/ removed)).
   - code/ added: converter snapshot 64eccadb13, dataset config, census inputs, run.sh, QC scripts and validation summaries.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
