@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults (Benavides-Varela, 2024)",
-  "description": "A BIDS-NIRS conversion of the pWM-adults dataset, containing continuous-wave fNIRS recordings from 38 adult participants performing a phonological working memory task (task-pWMAd). Recordings were acquired with 156 channels at two wavelengths and a 5.20833 Hz sampling rate, and are stored in SNIRF format. The release also includes optode montage coordinates and an automated quality-control report.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 156 optical channels at two wavelengths and 5.20833 Hz, one recording per subject. The data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. Acquisition dates were coarsened to the year.",
+  "description": "A BIDS-NIRS conversion of the pWM-adults dataset, which contains continuous-wave fNIRS recordings from 38 adult participants performing a working memory task (task-pWMAd). Recordings have 156 optical channels at two wavelengths, sampled at 5.20833 Hz, and are provided in SNIRF format with optode montage coordinates and event annotations. The data derive from the Research Data Unipd release by Benavides-Varela (2024).",
+  "methods_description": "Continuous-wave fNIRS was recorded with 156 channels at two wavelengths and a sampling rate of 5.20833 Hz, one run per subject. Time series, probe coordinates and event onsets were converted to BIDS-NIRS SNIRF without filtering, resampling or rescaling. Measurement dates were replaced with placeholders.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,7 +14,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "Memory, Short-Term",
@@ -23,7 +23,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     },
     {
-      "term": "phonological working memory"
+      "term": "prosody"
     },
     {
       "term": "adults"
@@ -55,7 +55,7 @@
     "nirs"
   ],
   "sizes": [
-    "3.96 GB (83 files)"
+    "4.81 GB (121 files)"
   ],
   "formats": [
     ".html",
@@ -68,5 +68,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0a34cbc6f46082175bcd8528b65d280d24d806f43182f2459b15686b65083bb7"
+  "source_hash": "d58361494bb98b77fc103e5a064256665ae68bcd26c783a2f4701609496ec61e"
 }
