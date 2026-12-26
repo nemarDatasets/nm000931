@@ -1,3 +1,6 @@
+1.0.27	2026-12-26
+	- Corrected pWM expansion in README Experiment section from prosody to phonological working memory (matching Research Data Unipd 1405) and removed stale sourcedata/ listing line.
+
 1.0.26	2026-12-26
 	- Rebuilt all 38 SNIRF files from scratch in HDF5 write mode (MeasurementDate=1985-01-01, MeasurementTime=00:00:00; zero residual raw-byte dates or times).
 	- Expanded pWM-adults Experiment description and updated measurement-date wording in README.

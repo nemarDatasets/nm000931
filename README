@@ -36,7 +36,6 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Conversion and provenance notes
 
 - Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
-- The upstream archive and native non-BIDS data are not included in `sourcedata/`; that directory contains only the source-provenance README and licence statement. The upstream release remains available at the cited DOI.
 
 ## Directory layout
 
@@ -44,9 +43,8 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - `participants.tsv`, `participants.json`, and `task-pWMAd_events.json` — participant table, column metadata, and root event definitions.
 - `sub-*/nirs/` — 38 subject directories, each with one SNIRF recording and its NIRS JSON, channels, events, optodes, and coordinate-system sidecars.
 - `code/` — conversion, processing, and quality-control source files and summaries; `code/README` lists the tracked files.
-- `sourcedata/` — source provenance documentation only.
 - `derivatives/fnirs-montage/` — optode montage derivative; `derivatives/neuralreport/` — four-file quality-control derivative.
 
 ## Experiment
 
-This dataset contains **38 adult fNIRS recordings** from the **pWM-adults** (prosody working memory in adults) study (Research Data Unipd, `https://doi.org/10.25430/researchdata.cab.unipd.it.00001405`). Continuous-wave fNIRS recordings (`task-pWMAd`, `run-1`) are provided in BIDS-NIRS SNIRF format; all 38 SNIRF files were rebuilt from scratch in HDF5 write mode with `MeasurementDate=1985-01-01` and `MeasurementTime=00:00:00` (zero residual raw-byte dates or times). Refer to the upstream dataset record and associated publication for full stimulus, condition, and procedure details.
+This dataset contains **38 adult fNIRS recordings** from the **pWM-adults** (phonological working memory in adults) study (Research Data Unipd, `https://doi.org/10.25430/researchdata.cab.unipd.it.00001405`). Continuous-wave fNIRS recordings (`task-pWMAd`, `run-1`) are provided in BIDS-NIRS SNIRF format; all 38 SNIRF files were rebuilt from scratch in HDF5 write mode with `MeasurementDate=1985-01-01` and `MeasurementTime=00:00:00` (zero residual raw-byte dates or times). Refer to the upstream dataset record and associated publication for full stimulus, condition, and procedure details.
