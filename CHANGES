@@ -1,3 +1,7 @@
+1.0.28	2026-12-26
+	- Disclosed duplicated upstream SNIRF stim groups (474 groups / 237 names; 0.0 placeholders) and noted that *_events.tsv sidecars are deduplicated.
+	- Removed stale paper_match/ reference from code/README and stale sourcedata/ line from README.
+
 1.0.27	2026-12-26
 	- Corrected pWM expansion in README Experiment section from prosody to phonological working memory (matching Research Data Unipd 1405) and removed stale sourcedata/ listing line.
 

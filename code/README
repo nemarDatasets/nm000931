@@ -8,7 +8,6 @@ Tracked directories and files:
 - `pipeline/` — generic conversion, enrichment, date-scan, load-check, and quality-control utilities.
 - `processing/` — optional MNE-NIRS processing configuration and pipeline.
 - `qc/` — channel, unit, and recording quality summaries.
-- `paper_match/` — source-record matching notes.
 - `review/` — retained machine-readable conversion and verification summaries.
 - `track2/` — retained BIDS-NIRS enrichment metadata and checksum record.
 - `facts.json` and `summary.json` — deposit-level factual summaries.

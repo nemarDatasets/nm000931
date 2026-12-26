@@ -1,6 +1,5 @@
 # pWM-adults (Benavides-Varela, 2024)
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
 
 ## Overview and scope of this NEMAR deposit
 
@@ -48,3 +47,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Experiment
 
 This dataset contains **38 adult fNIRS recordings** from the **pWM-adults** (phonological working memory in adults) study (Research Data Unipd, `https://doi.org/10.25430/researchdata.cab.unipd.it.00001405`). Continuous-wave fNIRS recordings (`task-pWMAd`, `run-1`) are provided in BIDS-NIRS SNIRF format; all 38 SNIRF files were rebuilt from scratch in HDF5 write mode with `MeasurementDate=1985-01-01` and `MeasurementTime=00:00:00` (zero residual raw-byte dates or times). Refer to the upstream dataset record and associated publication for full stimulus, condition, and procedure details.
+
+## SNIRF stimulus groups
+
+Each of the 38 SNIRF files preserves duplicate upstream `stim` groups (e.g., `stim010` and `stim10` with identical data; 474 groups for 237 names, of which 191 hold a `0.0` placeholder row). The companion `*_events.tsv` sidecars are deduplicated (e.g., 512 rows in `sub-01`), so readers should prefer `*_events.tsv` over raw SNIRF `stim` groups.
