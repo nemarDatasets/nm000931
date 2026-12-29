@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-11T06:08:35+00:00",
   "dataset_id": "nm000931_nrtest",
-  "dataset_title": "pWM-adults: phonological working memory fNIRS recordings in Italian adults",
+  "dataset_title": "pWM-adults (Benavides-Varela, 2024): fNIRS of 38 adults during a phonological working memory task",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",

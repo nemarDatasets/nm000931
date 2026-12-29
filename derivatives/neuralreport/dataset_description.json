@@ -1,5 +1,5 @@
 {
-  "Name": "NeuralReport QC derivatives for pWM-adults: phonological working memory fNIRS recordings in Italian adults",
+  "Name": "NeuralReport QC derivatives for pWM-adults (Benavides-Varela, 2024): fNIRS of 38 adults during a phonological working memory task",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "GeneratedBy": [

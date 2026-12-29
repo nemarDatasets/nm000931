@@ -1,4 +1,4 @@
-# pWM-adults (Benavides-Varela, 2024)
+# pWM-adults (Benavides-Varela, 2024): fNIRS of 38 adults during a phonological working memory task
 
 
 ## Overview and scope of this NEMAR deposit
@@ -47,6 +47,12 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Experiment
 
 This dataset contains **38 adult fNIRS recordings** from the **pWM-adults** (phonological working memory in adults) study (Research Data Unipd, `https://doi.org/10.25430/researchdata.cab.unipd.it.00001405`). Continuous-wave fNIRS recordings (`task-pWMAd`, `run-1`) are provided in BIDS-NIRS SNIRF format. Refer to the upstream dataset record and associated publication for full stimulus, condition, and procedure details.
+
+## Channel quality
+
+- Seven channels in two recordings are marked `bad`, with the reason in `status_description`: `S6_D20` at both wavelengths and `S18_D13`, `S18_D14`, `S18_D16` and `S18_D27` at 760 nm in `sub-10`, and `S18_D27` at 760 nm in `sub-09`. They receive too little light, and neither of two tests finds a heartbeat.
+- Three more are weak and stay `good`, because the heartbeat test does not work in these recordings: `S18_D13 760` in `sub-08`, `S18_D27 760` in `sub-08`, `S18_D16 760` in `sub-09`.
+- In all 38 recordings, `S21_D29` holds exactly the same data as `S9_D24`, at both wavelengths. Do not count the two as independent channels.
 
 ## SNIRF stimulus groups
 

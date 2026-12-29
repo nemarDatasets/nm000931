@@ -1,4 +1,4 @@
-# NeuralReport Quality Control — pWM-adults: phonological working memory fNIRS recordings in Italian adults
+# NeuralReport Quality Control — pWM-adults (Benavides-Varela, 2024): fNIRS of 38 adults during a phonological working memory task
 
 Automated signal quality and feasibility summary for `pWM-adults`.
 

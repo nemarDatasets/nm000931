@@ -1,3 +1,7 @@
+1.0.30	2026-12-29
+	- Marked 7 channels in sub-09 and sub-10 with too little light as bad; README names them, 3 weak ones and two channel pairs with identical data. No recording changed.
+	- Name: kept the title of the source and added what the data are; same title in README, code/README and quality report.
+
 1.0.29	2026-12-28
 	- README, conversion setting and provenance file: simplified the notes on source files. No recording, channel or event file changed.
 

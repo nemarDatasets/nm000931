@@ -12,4 +12,4 @@ Tracked directories and files:
 - `track2/` — retained BIDS-NIRS enrichment metadata and checksum record.
 - `facts.json` and `summary.json` — deposit-level factual summaries.
 
-The conversion targets the dataset named `pWM-adults: phonological working memory fNIRS recordings in Italian adults`, uses `CC-BY-4.0`, and writes BIDS-NIRS SNIRF data. The repository contains 38 subjects, 38 recordings, 156 channels per recording, and a declared sampling frequency of 5.20833 Hz in every NIRS JSON sidecar.
+The conversion targets the dataset named `pWM-adults (Benavides-Varela, 2024): fNIRS of 38 adults during a phonological working memory task`, uses `CC-BY-4.0`, and writes BIDS-NIRS SNIRF data. The repository contains 38 subjects, 38 recordings, 156 channels per recording, and a declared sampling frequency of 5.20833 Hz in every NIRS JSON sidecar.
