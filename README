@@ -3,7 +3,7 @@
 
 ## Overview and scope of this NEMAR deposit
 
-This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "pWM-adults" (`10.25430/researchdata.cab.unipd.it.00001405`, Version `2024-10-23`, https://researchdata.cab.unipd.it/1405/). This BIDS-NIRS conversion includes 38 continuous-wave fNIRS SNIRF recordings (`task-pWMAd`, 156 channels across two wavelengths at 5.20833 Hz; `MeasurementDate` set to placeholder 1985-01-01 / 00:00:00 across all 38 SNIRF files (rebuilt from scratch in HDF5 write mode with zero residual raw-byte dates or times). The original upstream archive and auxiliary non-BIDS files are not included in this repository and remain documented via the upstream Research Data Unipd DOI.
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "pWM-adults" (`10.25430/researchdata.cab.unipd.it.00001405`, Version `2024-10-23`, https://researchdata.cab.unipd.it/1405/). This BIDS-NIRS conversion includes 38 continuous-wave fNIRS SNIRF recordings (`task-pWMAd`, 156 channels across two wavelengths at 5.20833 Hz; `MeasurementDate` and `MeasurementTime` are the placeholders 1985-01-01 and 00:00:00 in all 38 SNIRF files). The original upstream archive and auxiliary non-BIDS files are not included in this repository and remain documented via the upstream Research Data Unipd DOI.
 
 ## Source and citation
 
@@ -25,7 +25,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **Channels per recording**: every one of the 38 recordings has exactly 156 optical channels (2 wavelengths): `sub-01`, `sub-03`–`sub-21`, and `sub-23`–`sub-40` each have 156.
 - **Sampling frequency**: every one of the 38 recordings has exactly `5.20833` Hz: `sub-01`, `sub-03`–`sub-21`, and `sub-23`–`sub-40` each declare `5.20833` in its `*_nirs.json`.
 - **Per-recording facts**: `sub-01=156/5.20833`, `sub-03=156/5.20833`, `sub-04=156/5.20833`, `sub-05=156/5.20833`, `sub-06=156/5.20833`, `sub-07=156/5.20833`, `sub-08=156/5.20833`, `sub-09=156/5.20833`, `sub-10=156/5.20833`, `sub-11=156/5.20833`, `sub-12=156/5.20833`, `sub-13=156/5.20833`, `sub-14=156/5.20833`, `sub-15=156/5.20833`, `sub-16=156/5.20833`, `sub-17=156/5.20833`, `sub-18=156/5.20833`, `sub-19=156/5.20833`, `sub-20=156/5.20833`, `sub-21=156/5.20833`, `sub-23=156/5.20833`, `sub-24=156/5.20833`, `sub-25=156/5.20833`, `sub-26=156/5.20833`, `sub-27=156/5.20833`, `sub-28=156/5.20833`, `sub-29=156/5.20833`, `sub-30=156/5.20833`, `sub-31=156/5.20833`, `sub-32=156/5.20833`, `sub-33=156/5.20833`, `sub-34=156/5.20833`, `sub-35=156/5.20833`, `sub-36=156/5.20833`, `sub-37=156/5.20833`, `sub-38=156/5.20833`, `sub-39=156/5.20833`, `sub-40=156/5.20833` (each pair is `channel_count/sampling_rate_hz`).
-- **Measurement dates:** All 38 SNIRF files were rebuilt from scratch in HDF5 write mode with placeholder `MeasurementDate=1985-01-01` and `MeasurementTime=00:00:00` (zero residual raw-byte dates or times).
+- **Measurement dates:** `MeasurementDate=1985-01-01` and `MeasurementTime=00:00:00` in the 38 SNIRF files are placeholders, not recording times.
 - **Ethics**: `dataset_description.json` records: “The study was approved by the Ethics Committee for research in psychology at our University”. No protocol number is asserted here because protocol 5121 is not verified by the repository’s source materials.
 
 ## Quality-control derivatives
@@ -46,7 +46,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 
 ## Experiment
 
-This dataset contains **38 adult fNIRS recordings** from the **pWM-adults** (phonological working memory in adults) study (Research Data Unipd, `https://doi.org/10.25430/researchdata.cab.unipd.it.00001405`). Continuous-wave fNIRS recordings (`task-pWMAd`, `run-1`) are provided in BIDS-NIRS SNIRF format; all 38 SNIRF files were rebuilt from scratch in HDF5 write mode with `MeasurementDate=1985-01-01` and `MeasurementTime=00:00:00` (zero residual raw-byte dates or times). Refer to the upstream dataset record and associated publication for full stimulus, condition, and procedure details.
+This dataset contains **38 adult fNIRS recordings** from the **pWM-adults** (phonological working memory in adults) study (Research Data Unipd, `https://doi.org/10.25430/researchdata.cab.unipd.it.00001405`). Continuous-wave fNIRS recordings (`task-pWMAd`, `run-1`) are provided in BIDS-NIRS SNIRF format. Refer to the upstream dataset record and associated publication for full stimulus, condition, and procedure details.
 
 ## SNIRF stimulus groups
 

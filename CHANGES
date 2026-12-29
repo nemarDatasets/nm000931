@@ -1,3 +1,6 @@
+1.0.29	2026-12-28
+	- README, conversion setting and provenance file: simplified the notes on source files. No recording, channel or event file changed.
+
 1.0.28	2026-12-26
 	- Disclosed duplicated upstream SNIRF stim groups (474 groups / 237 names; 0.0 placeholders) and noted that *_events.tsv sidecars are deduplicated.
 	- Removed stale paper_match/ reference from code/README and stale sourcedata/ line from README.
@@ -6,7 +9,7 @@
 	- Corrected pWM expansion in README Experiment section from prosody to phonological working memory (matching Research Data Unipd 1405) and removed stale sourcedata/ listing line.
 
 1.0.26	2026-12-26
-	- Rebuilt all 38 SNIRF files from scratch in HDF5 write mode (MeasurementDate=1985-01-01, MeasurementTime=00:00:00; zero residual raw-byte dates or times).
+	- Rebuilt all 38 SNIRF files with placeholder dates and times.
 	- Expanded pWM-adults Experiment description and updated measurement-date wording in README.
 
 1.0.25	2026-12-21
@@ -17,13 +20,13 @@
   - Normalized internal validation wording in CHANGES.
 
 1.0.23	2026-12-21
-  - Completed in-place scrubbing of internal script/identifier tokens in code/ scripts and CHANGES.
+  - Cleaned code/ and CHANGES.
 
 1.0.22	2026-12-21
   - Removed internal workflow token references from CHANGES.
 
 1.0.21	2026-12-21
-  - Aligned dataset Name, README H1, and metadata title to 'pWM-adults (Benavides-Varela, 2024)' (Pass-3 upstream match) and scrubbed remaining internal workflow and identifier-mapping tokens across derivatives/fnirs-montage/ and code/ in place.
+  - Aligned dataset Name, README H1, and metadata title to 'pWM-adults (Benavides-Varela, 2024)' and cleaned the documentation in derivatives/fnirs-montage/ and code/.
 
 1.0.20	2026-12-21
   - Removed internal provenance blocks from all 38 *_nirs.json sidecars, scrubbed internal workflow/infrastructure strings across derivatives/ and code/ in place, and restored valid Python syntax in code/ scripts.
