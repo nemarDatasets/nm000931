@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults (Benavides-Varela, 2024)",
-  "description": "Continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task (pWM-adults). The data were converted to BIDS-NIRS (SNIRF) format from the public Research Data Unipd release, with 156 optical channels recorded at 5.20833 Hz per participant. Events, optode coordinates, and quality-control derivatives are included.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 156 channels at two wavelengths and a 5.20833 Hz sampling rate, one recording per participant for the task-pWMAd task. The conversion to BIDS-NIRS SNIRF involved no filtering, resampling, or rescaling. Measurement dates were replaced with placeholders.",
+  "description": "A BIDS-NIRS conversion of the pWM-adults dataset, which contains continuous-wave fNIRS recordings from 38 adults performing a phonological working memory task. Recordings were collected with 156 optical channels at two wavelengths and a 5.20833 Hz sampling rate, and are provided in SNIRF format with events, optode coordinates, and quality-control derivatives. The data derive from the Research Data Unipd deposit.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 5.20833 Hz with 156 channels at two wavelengths, using a single run of the phonological working memory task (task-pWMAd) per participant. Data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,13 +14,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "phonological working memory"
@@ -29,7 +23,12 @@
       "term": "adults"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
+    },
+    {
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     }
   ],
   "related_identifiers": [
@@ -68,5 +67,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d04cb97f800a1d605a4164ae5a47e82cf743e346809edc64334fd48b39915cb3"
+  "source_hash": "2eb7f08655b4e1b01a31f7734531607b15f95d6bd7f2e6300bf16a5f342266b6"
 }
