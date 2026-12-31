@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "pWM-adults (Benavides-Varela, 2024): fNIRS of 38 adults during a phonological working memory task",
-  "description": "This dataset provides continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a phonological working memory task (pWM-adults). It is a BIDS-NIRS (SNIRF) conversion of the public Research Data Unipd release, with 156 optical channels at two wavelengths sampled at 5.20833 Hz. Event files, optode montages and quality-control derivatives are included.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 156 channels at two wavelengths (760 nm and a second wavelength) at 5.20833 Hz while 38 adult participants performed a phonological working memory task (task-pWMAd). Data were converted to BIDS-NIRS SNIRF without filtering, resampling or rescaling.",
+  "description": "This dataset provides continuous-wave fNIRS recordings from 38 adults performing a phonological working memory task (pWM-adults). Data were acquired with 156 optical channels at two wavelengths and a 5.20833 Hz sampling rate, and are released in BIDS-NIRS (SNIRF) format. It is a curated BIDS conversion of the public Research Data Unipd deposit, with quality-control and montage derivatives.",
+  "methods_description": "Continuous-wave fNIRS was recorded in 38 adult participants during a phonological working memory task (task-pWMAd, one run per subject), with 156 channels at two wavelengths sampled at 5.20833 Hz. Data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,7 @@
       "term": "adults"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -68,5 +68,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "53ceec6cd9c43588ec92c79013bbedb89e62fe71b38d278b7aa2da7c3be786d2"
+  "source_hash": "ad9948209a7f276fc346c205360a2452a8f762c527476164fb62781d710e0e2d"
 }
